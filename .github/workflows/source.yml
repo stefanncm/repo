@@ -1,0 +1,63 @@
+name: Update Sileo source
+
+# https://stefanncm.github.io/repo/ : Orbit17 (Tweaks) + Rewind17 (Applications)
+on:
+  push:
+  schedule:
+    - cron: "17 * * * *"   # every hour: picks up new Orbit17 and Rewind17 builds
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sileo-source
+  cancel-in-progress: false
+
+jobs:
+  source:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Get the current source (gh-pages branch)
+        run: |
+          git fetch origin gh-pages --depth 1 && git worktree add site origin/gh-pages || { git worktree add --detach site && cd site && git checkout --orphan gh-pages && git rm -rf . -q || true; }
+
+      - name: Collect packages from each project's own source
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq dpkg-dev apt-utils xz-utils bzip2 zstd >/dev/null
+          mkdir -p site/debs
+          for R in https://stefanncm.github.io/Orbit17 https://stefanncm.github.io/Rewind17; do
+            curl -fsSL "$R/Packages" -o p.txt || { curl -fsSL "$R/Packages.gz" | gunzip > p.txt; } || continue
+            grep '^Filename:' p.txt | awk '{print $2}' | while read f; do
+              [ -f "site/debs/$(basename "$f")" ] || curl -fsSL "$R/$f" -o "site/debs/$(basename "$f")" || true
+            done
+          done
+          # keep the 5 newest versions of each package
+          for p in com.stefanncm.orbit17 com.stefanncm.rewind17; do
+            ls -1 site/debs/${p}_*.deb 2>/dev/null | sort -V | head -n -5 | xargs -r rm -f
+          done
+          ls -1 site/debs
+
+      - name: Build the source
+        run: |
+          cp static/CydiaIcon.png static/index.html site/
+          touch site/.nojekyll
+          cd site
+          # Section per package: Orbit17 under Tweaks, Rewind17 under Applications
+          printf 'com.stefanncm.orbit17 optional Tweaks\ncom.stefanncm.rewind17 optional Applications\n' > ../override
+          dpkg-scanpackages -m debs ../override > Packages
+          gzip -9kf Packages; bzip2 -9kf Packages; xz -9kf Packages; zstd -19 -qf Packages -o Packages.zst
+          rm -f Release && apt-ftparchive -c ../static/repo.conf release . > ../Release.tmp && mv ../Release.tmp Release
+          grep -E '^(Package|Version|Section):' Packages
+
+      - name: Publish
+        run: |
+          cd site
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add -A
+          if [ -z "$(git diff --cached --name-only | grep -v '^Release$')" ]; then echo "No changes"; exit 0; fi
+          git commit -qm "Source update $(date -u +%F' '%H:%M)"
+          git push -q origin HEAD:gh-pages
