@@ -2,10 +2,7 @@ name: Update Sileo source
 
 # https://stefanncm.github.io/repo/ : Orbit17 (Tweaks) + Rewind17 (Applications)
 on:
-  push:
-  schedule:
-    - cron: "17 * * * *"   # every hour: picks up new Orbit17 and Rewind17 builds
-  workflow_dispatch:
+  workflow_dispatch:   # manual only: Actions -> Update Sileo source -> Run workflow
 
 permissions:
   contents: write
