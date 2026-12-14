@@ -1,6 +1,6 @@
 name: Update Sileo source
 
-# https://stefanncm.github.io/repo/ : Orbit17 (Tweaks) + Rewind17 (Applications)
+# https://stefanncm.github.io/repo/ : Orbit17 + Orbit16 (Tweaks), Rewind17 (Applications)
 on:
   workflow_dispatch:   # manual only: Actions -> Update Sileo source -> Run workflow
 
@@ -26,15 +26,17 @@ jobs:
           sudo apt-get update -qq && sudo apt-get install -y -qq dpkg-dev apt-utils xz-utils bzip2 zstd >/dev/null
           mkdir -p site/debs
           # read straight from each project's gh-pages branch (no waiting for GitHub Pages to deploy)
-          for R in https://raw.githubusercontent.com/stefanncm/Orbit17/gh-pages https://raw.githubusercontent.com/stefanncm/Rewind17/gh-pages; do
+          for R in https://raw.githubusercontent.com/stefanncm/Orbit17/gh-pages https://raw.githubusercontent.com/stefanncm/Orbit16/gh-pages https://raw.githubusercontent.com/stefanncm/Rewind17/gh-pages; do
             curl -fsSL "$R/Packages" -o p.txt || { curl -fsSL "$R/Packages.gz" | gunzip > p.txt; } || continue
             grep '^Filename:' p.txt | awk '{print $2}' | while read f; do
               [ -f "site/debs/$(basename "$f")" ] || curl -fsSL "$R/$f" -o "site/debs/$(basename "$f")" || true
             done
           done
-          # keep only the newest version of each package
-          for p in com.stefanncm.orbit17 com.stefanncm.rewind17; do
-            ls -1 site/debs/${p}_*.deb 2>/dev/null | sort -V | head -n -1 | xargs -r rm -f
+          # keep only the newest version of each package, per architecture (Orbit16 has a rootless and a RootHide deb)
+          for f in site/debs/*.deb; do
+            echo "$(dpkg-deb -f "$f" Package)|$(dpkg-deb -f "$f" Architecture)|$(dpkg-deb -f "$f" Version)|$f"
+          done | sort -t'|' -k1,1 -k2,2 -k3,3V | awk -F'|' '{k=$1"|"$2; if (k in last) print last[k]; last[k]=$4}' | xargs -r rm -f
+          ls -1 site/debs/${p}_*.deb 2>/dev/null | sort -V | head -n -1 | xargs -r rm -f
           done
           ls -1 site/debs
 
@@ -44,7 +46,7 @@ jobs:
           touch site/.nojekyll
           cd site
           # Section per package: Orbit17 under Tweaks, Rewind17 under Applications
-          printf 'com.stefanncm.orbit17 optional Tweaks\ncom.stefanncm.rewind17 optional Applications\n' > ../override
+          printf 'com.stefanncm.orbit17 optional Tweaks\ncom.stefanncm.orbit16 optional Tweaks\ncom.stefanncm.rewind17 optional Applications\n' > ../override
           dpkg-scanpackages -m debs ../override > Packages
           gzip -9kf Packages; bzip2 -9kf Packages; xz -9kf Packages; zstd -19 -qf Packages -o Packages.zst
           rm -f Release && apt-ftparchive -c ../static/repo.conf release . > ../Release.tmp && mv ../Release.tmp Release
