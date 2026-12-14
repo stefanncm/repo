@@ -36,8 +36,6 @@ jobs:
           for f in site/debs/*.deb; do
             echo "$(dpkg-deb -f "$f" Package)|$(dpkg-deb -f "$f" Architecture)|$(dpkg-deb -f "$f" Version)|$f"
           done | sort -t'|' -k1,1 -k2,2 -k3,3V | awk -F'|' '{k=$1"|"$2; if (k in last) print last[k]; last[k]=$4}' | xargs -r rm -f
-          ls -1 site/debs/${p}_*.deb 2>/dev/null | sort -V | head -n -1 | xargs -r rm -f
-          done
           ls -1 site/debs
 
       - name: Build the source
