@@ -32,9 +32,9 @@ jobs:
               [ -f "site/debs/$(basename "$f")" ] || curl -fsSL "$R/$f" -o "site/debs/$(basename "$f")" || true
             done
           done
-          # keep the 5 newest versions of each package
+          # keep only the newest version of each package
           for p in com.stefanncm.orbit17 com.stefanncm.rewind17; do
-            ls -1 site/debs/${p}_*.deb 2>/dev/null | sort -V | head -n -5 | xargs -r rm -f
+            ls -1 site/debs/${p}_*.deb 2>/dev/null | sort -V | head -n -1 | xargs -r rm -f
           done
           ls -1 site/debs
 
