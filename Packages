@@ -1,53 +1,5 @@
 Package: com.stefanncm.orbit17
-Version: 1.7.1
-Architecture: iphoneos-arm64e
-Maintainer: stefanncm
-Installed-Size: 988
-Depends: mobilesubstrate, preferenceloader, firmware (>= 17.0)
-Conflicts: com.local.jynx17, com.local.orbit17
-Replaces: com.local.jynx17, com.local.orbit17
-Provides: com.local.orbit17
-Filename: debs/com.stefanncm.orbit17_1.7.1_iphoneos-arm64e.deb
-Size: 113894
-MD5sum: eba5a501a2d82e729b992c6cf9b311b5
-SHA1: f35f87f0ede0e12eafb381af07f576ae581ca5ef
-SHA256: 108cefe08cd1cdc125cb26fc606ccba0246cf6f89a766b8db92d1aa224049b71
-Section: Tweaks
-Priority: optional
-Homepage: https://github.com/stefanncm/Orbit17
-Description: All-in-one tweak for iOS 17: Lock Screen, Phone, SpringBoard, App Switcher, Control Center, WhatsApp, Settings grouping and more, with backup and restore.
-Author: stefanncm
-Depiction: https://stefanncm.github.io/Orbit17/depictions/orbit17.html
-Icon: https://stefanncm.github.io/Orbit17/icon.png
-Name: Orbit17
-Sileodepiction: https://stefanncm.github.io/Orbit17/depictions/orbit17.json
-
-Package: com.stefanncm.orbit17
-Version: 1.7.2
-Architecture: iphoneos-arm64e
-Maintainer: stefanncm
-Installed-Size: 988
-Depends: mobilesubstrate, preferenceloader, firmware (>= 17.0)
-Conflicts: com.local.jynx17, com.local.orbit17
-Replaces: com.local.jynx17, com.local.orbit17
-Provides: com.local.orbit17
-Filename: debs/com.stefanncm.orbit17_1.7.2_iphoneos-arm64e.deb
-Size: 114458
-MD5sum: 6059f32e9aa559fb552813cf0675c044
-SHA1: 47ec04de1e2feb142f427d6175d1097ed797e2a7
-SHA256: 005d93a1bbbae4357aa9e25fc3e19846a7915c190e4224dd6fe2b95152bc173d
-Section: Tweaks
-Priority: optional
-Homepage: https://github.com/stefanncm/Orbit17
-Description: All-in-one tweak for iOS 17: Lock Screen, Phone, SpringBoard, App Switcher, Control Center, WhatsApp, Settings grouping and more, with backup and restore.
-Author: stefanncm
-Depiction: https://stefanncm.github.io/Orbit17/depictions/orbit17.html
-Icon: https://stefanncm.github.io/Orbit17/icon.png
-Name: Orbit17
-Sileodepiction: https://stefanncm.github.io/Orbit17/depictions/orbit17.json
-
-Package: com.stefanncm.orbit17
-Version: 1.7.3
+Version: 1.7.4
 Architecture: iphoneos-arm64e
 Maintainer: stefanncm
 Installed-Size: 1040
@@ -55,11 +7,11 @@ Depends: mobilesubstrate, preferenceloader, firmware (>= 17.0)
 Conflicts: com.local.jynx17, com.local.orbit17
 Replaces: com.local.jynx17, com.local.orbit17
 Provides: com.local.orbit17
-Filename: debs/com.stefanncm.orbit17_1.7.3_iphoneos-arm64e.deb
-Size: 115744
-MD5sum: 0e81802063cfdb305718678fb0be96d1
-SHA1: c2b130888d78cfa33a5c523f4a2461d0a5dee8be
-SHA256: db8d0a66946dd7061fd0e059822f2708f1f6723d644621ae1dbf8ea0140aa90e
+Filename: debs/com.stefanncm.orbit17_1.7.4_iphoneos-arm64e.deb
+Size: 115728
+MD5sum: fb8ebaadd1aec022ccd6ffe0cc35f170
+SHA1: e1aa594685c8012178039502eab4ce66fee1db33
+SHA256: 0d0cc337fa50c407ff6131ae84bba04669645b26fe689b93b5ced6d84e58d2e6
 Section: Tweaks
 Priority: optional
 Homepage: https://github.com/stefanncm/Orbit17
@@ -69,69 +21,6 @@ Depiction: https://stefanncm.github.io/Orbit17/depictions/orbit17.html
 Icon: https://stefanncm.github.io/Orbit17/icon.png
 Name: Orbit17
 Sileodepiction: https://stefanncm.github.io/Orbit17/depictions/orbit17.json
-
-Package: com.stefanncm.rewind17
-Version: 1.0.0
-Architecture: iphoneos-arm64e
-Maintainer: stefanncm
-Installed-Size: 660
-Depends: firmware (>= 15.0), dpkg, apt
-Filename: debs/com.stefanncm.rewind17_1.0.0_iphoneos-arm64e.deb
-Size: 128384
-MD5sum: 0c86583c366aa57d9dd389753925bfb9
-SHA1: 512b7c9dddaf888a7905ef4abe09f1cf0797df1a
-SHA256: 54b3d31b395cbfff2b45d04a1cc5100eefae4950c5cae48b44445d63328614fb
-Section: Applications
-Priority: optional
-Homepage: https://github.com/stefanncm/Rewind17
-Description: Back up your tweaks with their dependencies, .deb files, preferences and Sileo sources into one dated zip, and restore them later (even offline).
-Author: stefanncm
-Depiction: https://stefanncm.github.io/Rewind17/depictions/rewind17.html
-Icon: https://stefanncm.github.io/Rewind17/icon.png
-Name: Rewind17
-Sileodepiction: https://stefanncm.github.io/Rewind17/depictions/rewind17.json
-
-Package: com.stefanncm.rewind17
-Version: 1.0.1
-Architecture: iphoneos-arm64e
-Maintainer: stefanncm
-Installed-Size: 660
-Depends: firmware (>= 15.0), dpkg, apt
-Filename: debs/com.stefanncm.rewind17_1.0.1_iphoneos-arm64e.deb
-Size: 130242
-MD5sum: 9ab5d4de901d3e2db6c8c7fa8aa99a00
-SHA1: a3fc211e3d1c6b7033ab60d648bcd7d27ed93aa1
-SHA256: 091e759e0764ffb79ad41448f76b6d6be6f55fc10c33918e15a921547c296c0a
-Section: Applications
-Priority: optional
-Homepage: https://github.com/stefanncm/Rewind17
-Description: Back up your tweaks with their dependencies, .deb files, preferences and Sileo sources into one dated zip, and restore them later (even offline).
-Author: stefanncm
-Depiction: https://stefanncm.github.io/Rewind17/depictions/rewind17.html
-Icon: https://stefanncm.github.io/Rewind17/icon.png
-Name: Rewind17
-Sileodepiction: https://stefanncm.github.io/Rewind17/depictions/rewind17.json
-
-Package: com.stefanncm.rewind17
-Version: 1.0.2
-Architecture: iphoneos-arm64e
-Maintainer: stefanncm
-Installed-Size: 660
-Depends: firmware (>= 15.0), dpkg, apt
-Filename: debs/com.stefanncm.rewind17_1.0.2_iphoneos-arm64e.deb
-Size: 130166
-MD5sum: 10e76b829ab4c8ff0074d145336dd768
-SHA1: 58a08bf4b007fe1f596089a2393e685095da2e6a
-SHA256: 62ccdf730029f97582d75b91cc308d2b88841df0a366ae61df751af33a9cf3de
-Section: Applications
-Priority: optional
-Homepage: https://github.com/stefanncm/Rewind17
-Description: Back up your tweaks with their dependencies, .deb files, preferences and Sileo sources into one dated zip, and restore them later (even offline).
-Author: stefanncm
-Depiction: https://stefanncm.github.io/Rewind17/depictions/rewind17.html
-Icon: https://stefanncm.github.io/Rewind17/icon.png
-Name: Rewind17
-Sileodepiction: https://stefanncm.github.io/Rewind17/depictions/rewind17.json
 
 Package: com.stefanncm.rewind17
 Version: 1.0.3
