@@ -1,5 +1,5 @@
 Package: com.stefanncm.orbit17
-Version: 1.7.4
+Version: 1.7.5
 Architecture: iphoneos-arm64e
 Maintainer: stefanncm
 Installed-Size: 1040
@@ -7,11 +7,11 @@ Depends: mobilesubstrate, preferenceloader, firmware (>= 17.0)
 Conflicts: com.local.jynx17, com.local.orbit17
 Replaces: com.local.jynx17, com.local.orbit17
 Provides: com.local.orbit17
-Filename: debs/com.stefanncm.orbit17_1.7.4_iphoneos-arm64e.deb
-Size: 115728
-MD5sum: fb8ebaadd1aec022ccd6ffe0cc35f170
-SHA1: e1aa594685c8012178039502eab4ce66fee1db33
-SHA256: 0d0cc337fa50c407ff6131ae84bba04669645b26fe689b93b5ced6d84e58d2e6
+Filename: debs/com.stefanncm.orbit17_1.7.5_iphoneos-arm64e.deb
+Size: 116262
+MD5sum: 5cdcea80595c1023cbde02c8840caa15
+SHA1: d24011e202a87b066e42c72919257fff8e35201a
+SHA256: 50d20cdf0399d56657586daff537cbc325ad60ac316a5e8d2c2ef0bb12d35730
 Section: Tweaks
 Priority: optional
 Homepage: https://github.com/stefanncm/Orbit17
