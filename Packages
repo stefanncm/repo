@@ -41,7 +41,7 @@ Name: Orbit16
 Sileodepiction: https://stefanncm.github.io/orbit16/depictions/orbit16.json
 
 Package: com.stefanncm.orbit17
-Version: 1.9.1
+Version: 1.10.0
 Architecture: iphoneos-arm64e
 Maintainer: stefanncm
 Installed-Size: 1060
@@ -49,11 +49,11 @@ Depends: mobilesubstrate, preferenceloader, firmware (>= 17.0)
 Conflicts: com.local.jynx17, com.local.orbit17
 Replaces: com.local.jynx17, com.local.orbit17
 Provides: com.local.orbit17
-Filename: debs/com.stefanncm.orbit17_1.9.1_iphoneos-arm64e.deb
-Size: 116848
-MD5sum: 2b49d82b2e0e38407dbb25cdbe874d86
-SHA1: dcfc14e2be0b6243ea828a0072cb66fb451d78b9
-SHA256: ddb6f357085741d185ec3deb8c91534c1e507bdb0ea48bcf3cb4038c188cfd2b
+Filename: debs/com.stefanncm.orbit17_1.10.0_iphoneos-arm64e.deb
+Size: 119948
+MD5sum: abd02141d0cf8d1a0a0aba28184e85aa
+SHA1: 10a8531824866028a3d49c2886e2574c6f93c1ac
+SHA256: d01ae985ca8e431ef72be24643d98f9bf5289cac8a8e73a54ecca366b848a503
 Section: Tweaks
 Priority: optional
 Homepage: https://github.com/stefanncm/Orbit17
@@ -65,7 +65,7 @@ Name: Orbit17
 Sileodepiction: https://stefanncm.github.io/Orbit17/depictions/orbit17.json
 
 Package: com.stefanncm.orbit17
-Version: 1.9.1
+Version: 1.10.0
 Architecture: iphoneos-arm64
 Maintainer: stefanncm
 Installed-Size: 1060
@@ -73,11 +73,11 @@ Depends: mobilesubstrate, preferenceloader, firmware (>= 17.0)
 Conflicts: com.local.jynx17, com.local.orbit17
 Replaces: com.local.jynx17, com.local.orbit17
 Provides: com.local.orbit17
-Filename: debs/com.stefanncm.orbit17_1.9.1_iphoneos-arm64.deb
-Size: 116804
-MD5sum: 83664d08ead2eb3d2c57ff180ec46171
-SHA1: 26306b6705f1f78c55fa5e781a7ea453236ddc82
-SHA256: c04c7d2f964f295d6cd9bc09ce1a80086c09a365b6955c49bf5a032112a07107
+Filename: debs/com.stefanncm.orbit17_1.10.0_iphoneos-arm64.deb
+Size: 119824
+MD5sum: 3f41b0386c8f87059a10cb0f2b9bb50e
+SHA1: 947d4b13889ff0dd83d9585e6240528fa00f8ea4
+SHA256: f8224f183155badadaace05d6b787a4bb35d6378b198e3f520ee8f93ec575934
 Section: Tweaks
 Priority: optional
 Homepage: https://github.com/stefanncm/Orbit17
