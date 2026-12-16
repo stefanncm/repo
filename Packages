@@ -1,14 +1,14 @@
 Package: com.stefanncm.orbit16
-Version: 1.1.2
+Version: 1.2.0
 Architecture: iphoneos-arm64
 Maintainer: stefanncm
 Installed-Size: 1076
 Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0), firmware (<< 17.0)
-Filename: debs/Orbit16_1.1.2_rootless_iphoneos-arm64.deb
-Size: 123780
-MD5sum: cf277c9ec5912cfa3527a81917f5ca15
-SHA1: cfdb6fe4a1a9d7014403ef97beb7e8659242f563
-SHA256: f5887bd64deedcbd023d8a6055abbf09d07e46b5f91ebc09df8d7773897d838d
+Filename: debs/Orbit16_1.2.0_rootless_iphoneos-arm64.deb
+Size: 126444
+MD5sum: 346ddc83a04440cdcec84280b7b59695
+SHA1: 080ad426f737f1f2dd571cb6a29569a9b6a94cf7
+SHA256: 18e6af8566552401559dc5ba5c3d3e1daeec2f4361b5a76f4234403389c79710
 Section: Tweaks
 Priority: optional
 Homepage: https://github.com/stefanncm/orbit16
@@ -20,16 +20,16 @@ Name: Orbit16
 Sileodepiction: https://stefanncm.github.io/orbit16/depictions/orbit16.json
 
 Package: com.stefanncm.orbit16
-Version: 1.1.2
+Version: 1.2.0
 Architecture: iphoneos-arm64e
 Maintainer: stefanncm
 Installed-Size: 1076
 Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0), firmware (<< 17.0)
-Filename: debs/Orbit16_1.1.2_roothide_iphoneos-arm64e.deb
-Size: 123686
-MD5sum: b49af6d9a8a75c122fbc9a3da7bb87dc
-SHA1: 06ede23d6ab62845dc31e3efdc259002df29f79d
-SHA256: f6c5cc7fb6ad1a2567ad373cb317a4147fc116862a30e5da99a89bcab2bf66c2
+Filename: debs/Orbit16_1.2.0_roothide_iphoneos-arm64e.deb
+Size: 126302
+MD5sum: 2d63eb1a513d4d64da4f90c2c22d8451
+SHA1: 080c7452d5264fcf8eef511cc9aaa54d29bea1ae
+SHA256: f1581ffb2ef337691819b0f046474127b708f6e435967a6cadbcd2f821cb3f92
 Section: Tweaks
 Priority: optional
 Homepage: https://github.com/stefanncm/orbit16
@@ -89,16 +89,16 @@ Name: Orbit17
 Sileodepiction: https://stefanncm.github.io/Orbit17/depictions/orbit17.json
 
 Package: com.stefanncm.rewind17
-Version: 1.3.7
+Version: 1.3.11
 Architecture: iphoneos-arm64e
 Maintainer: stefanncm
-Installed-Size: 840
+Installed-Size: 856
 Depends: firmware (>= 15.0), dpkg, apt
-Filename: debs/com.stefanncm.rewind17_1.3.7_iphoneos-arm64e.deb
-Size: 168858
-MD5sum: 1c158384ded2a1bc443cb3f20db2c692
-SHA1: d4f169b9369e7da3ee807daebda96a5fc2f89acd
-SHA256: 5de348acf396e7dc21d97e57386346f20987c6cd9e2f4c6643e75f3a1a5aad85
+Filename: debs/com.stefanncm.rewind17_1.3.11_iphoneos-arm64e.deb
+Size: 174518
+MD5sum: daa23ea6519a60fd5981b8fa8cd9611f
+SHA1: 806fd7ddc676411b8ceb958c392676f43b7359a7
+SHA256: e3ec70e9e032990ba9ac3f01313701abb70eb020d09944de35ca6ab4aab17ee2
 Section: Applications
 Priority: optional
 Homepage: https://github.com/stefanncm/rewind17
@@ -110,16 +110,16 @@ Name: Rewind17
 Sileodepiction: https://stefanncm.github.io/rewind17/depictions/rewind17.json
 
 Package: com.stefanncm.rewind17
-Version: 1.3.7
+Version: 1.3.11
 Architecture: iphoneos-arm64
 Maintainer: stefanncm
-Installed-Size: 840
+Installed-Size: 856
 Depends: firmware (>= 15.0), dpkg, apt
-Filename: debs/com.stefanncm.rewind17_1.3.7_iphoneos-arm64.deb
-Size: 169208
-MD5sum: 23029094a6a7baceca1216136c61a4b4
-SHA1: f3d2871c86235d5ee4bd67181466a630d9aed168
-SHA256: b467fd55bba7d2bb70ff423a47c70b17c059798434d7c82f2217d6c044c52050
+Filename: debs/com.stefanncm.rewind17_1.3.11_iphoneos-arm64.deb
+Size: 174670
+MD5sum: af42e855dd722bc64a54e001127faaeb
+SHA1: dd9a5010bff321c625f7abe4f908257b680e6f70
+SHA256: f602f4569b1c67a70bbd4a4952f2734dcbbcf84864ddbb512fd65b99d3f8114f
 Section: Applications
 Priority: optional
 Homepage: https://github.com/stefanncm/rewind17
