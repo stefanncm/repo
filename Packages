@@ -42,30 +42,6 @@ Sileodepiction: https://stefanncm.github.io/orbit16/depictions/orbit16.json
 
 Package: com.stefanncm.orbit17
 Version: 1.11.1
-Architecture: iphoneos-arm64
-Maintainer: stefanncm
-Installed-Size: 1076
-Depends: mobilesubstrate, preferenceloader, firmware (>= 17.0)
-Conflicts: com.local.jynx17, com.local.orbit17
-Replaces: com.local.jynx17, com.local.orbit17
-Provides: com.local.orbit17
-Filename: debs/com.stefanncm.orbit17_1.11.1_iphoneos-arm64.deb
-Size: 124088
-MD5sum: fda2746592f008fe5338337329eb2cb8
-SHA1: 9c4322451e3bcef00cb278077ec51253913645ee
-SHA256: cfad9116168868ea5b6d84141e1c646ac7366b5daa7449e75bd73be8d636789c
-Section: Tweaks
-Priority: optional
-Homepage: https://github.com/stefanncm/Orbit17
-Description: All-in-one tweak for iOS 17: Lock Screen, Phone, SpringBoard, App Switcher, Control Center, WhatsApp, Settings grouping and more, with backup and restore.
-Author: stefanncm
-Depiction: https://stefanncm.github.io/Orbit17/depictions/orbit17.html
-Icon: https://stefanncm.github.io/Orbit17/icon.png
-Name: Orbit17
-Sileodepiction: https://stefanncm.github.io/Orbit17/depictions/orbit17.json
-
-Package: com.stefanncm.orbit17
-Version: 1.11.1
 Architecture: iphoneos-arm64e
 Maintainer: stefanncm
 Installed-Size: 1076
@@ -88,17 +64,41 @@ Icon: https://stefanncm.github.io/Orbit17/icon.png
 Name: Orbit17
 Sileodepiction: https://stefanncm.github.io/Orbit17/depictions/orbit17.json
 
+Package: com.stefanncm.orbit17
+Version: 1.11.1
+Architecture: iphoneos-arm64
+Maintainer: stefanncm
+Installed-Size: 1076
+Depends: mobilesubstrate, preferenceloader, firmware (>= 17.0)
+Conflicts: com.local.jynx17, com.local.orbit17
+Replaces: com.local.jynx17, com.local.orbit17
+Provides: com.local.orbit17
+Filename: debs/com.stefanncm.orbit17_1.11.1_iphoneos-arm64.deb
+Size: 124088
+MD5sum: fda2746592f008fe5338337329eb2cb8
+SHA1: 9c4322451e3bcef00cb278077ec51253913645ee
+SHA256: cfad9116168868ea5b6d84141e1c646ac7366b5daa7449e75bd73be8d636789c
+Section: Tweaks
+Priority: optional
+Homepage: https://github.com/stefanncm/Orbit17
+Description: All-in-one tweak for iOS 17: Lock Screen, Phone, SpringBoard, App Switcher, Control Center, WhatsApp, Settings grouping and more, with backup and restore.
+Author: stefanncm
+Depiction: https://stefanncm.github.io/Orbit17/depictions/orbit17.html
+Icon: https://stefanncm.github.io/Orbit17/icon.png
+Name: Orbit17
+Sileodepiction: https://stefanncm.github.io/Orbit17/depictions/orbit17.json
+
 Package: com.stefanncm.rewind17
-Version: 1.3.12
+Version: 1.3.13
 Architecture: iphoneos-arm64
 Maintainer: stefanncm
 Installed-Size: 856
 Depends: firmware (>= 15.0), dpkg, apt
-Filename: debs/com.stefanncm.rewind17_1.3.12_iphoneos-arm64.deb
-Size: 175986
-MD5sum: 581a0f6c689d19f17d65aafc45abc4ba
-SHA1: 3f4cecf46bb345f0404b857abaed542e446d2279
-SHA256: f24be9d0db22a0718cdece6c42df642718e6c1217db08828dcddd603f274bf13
+Filename: debs/com.stefanncm.rewind17_1.3.13_iphoneos-arm64.deb
+Size: 174400
+MD5sum: d182e77c5eb2592a664786050ca5e4d4
+SHA1: a2eb1e10add448f3566f0da7e5ef50b78efe813b
+SHA256: d2757ec1ded218fd6e03e4d9c39c1a624e54be5e633401aad0c2d3e553fbf832
 Section: Applications
 Priority: optional
 Homepage: https://github.com/stefanncm/rewind17
@@ -110,16 +110,16 @@ Name: Rewind17
 Sileodepiction: https://stefanncm.github.io/rewind17/depictions/rewind17.json
 
 Package: com.stefanncm.rewind17
-Version: 1.3.12
+Version: 1.3.13
 Architecture: iphoneos-arm64e
 Maintainer: stefanncm
 Installed-Size: 856
 Depends: firmware (>= 15.0), dpkg, apt
-Filename: debs/com.stefanncm.rewind17_1.3.12_iphoneos-arm64e.deb
-Size: 176216
-MD5sum: 19bbf2144707dfde479ade6de1d4999d
-SHA1: 823f85fa65066e254396e5fe786d6e657d724019
-SHA256: ce6ce30520148ecfc596c39a4baa8a6733ac694511ebf8cb14ef470654db480d
+Filename: debs/com.stefanncm.rewind17_1.3.13_iphoneos-arm64e.deb
+Size: 174018
+MD5sum: 23da16de432d92d433603cef72e294c0
+SHA1: d0d7c28843d3723b8a26acec26aefcd3bbec9c2a
+SHA256: d08a072862623739f4f92722031946cca0a52b07f9ab009d36395fffcc23b624
 Section: Applications
 Priority: optional
 Homepage: https://github.com/stefanncm/rewind17
