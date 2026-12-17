@@ -1,14 +1,14 @@
 Package: com.stefanncm.orbit16
-Version: 1.2.1
-Architecture: iphoneos-arm64
+Version: 1.3.0
+Architecture: iphoneos-arm64e
 Maintainer: stefanncm
 Installed-Size: 1076
 Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0), firmware (<< 17.0)
-Filename: debs/Orbit16_1.2.1_rootless_iphoneos-arm64.deb
-Size: 126394
-MD5sum: cbcb056ccd9bd45e5fd2c1b712b1db83
-SHA1: 2ce81cf12ecb4a9fb18502427d8c017258b64ab7
-SHA256: a3c8197f22b4cbd1ed255204ac3821dad6b48caacd35c4ba9e3fb35db590b8e6
+Filename: debs/Orbit16_1.3.0_roothide_iphoneos-arm64e.deb
+Size: 126302
+MD5sum: 8af32b0d34541cae765517492bc3aff2
+SHA1: 049a8aab6cb6109b5667c350c3256ebbaca08946
+SHA256: f95ae5f34b2c4ac269cb8dafcb1d5bc5b4c015fefbde8f4544c950437c093fed
 Section: Tweaks
 Priority: optional
 Homepage: https://github.com/stefanncm/orbit16
@@ -20,16 +20,16 @@ Name: Orbit16
 Sileodepiction: https://stefanncm.github.io/orbit16/depictions/orbit16.json
 
 Package: com.stefanncm.orbit16
-Version: 1.2.1
-Architecture: iphoneos-arm64e
+Version: 1.3.0
+Architecture: iphoneos-arm64
 Maintainer: stefanncm
 Installed-Size: 1076
 Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0), firmware (<< 17.0)
-Filename: debs/Orbit16_1.2.1_roothide_iphoneos-arm64e.deb
-Size: 126268
-MD5sum: 29703f19c1dd25e5f5e756b359a92ff0
-SHA1: 119272cb5c1fae1ba6e70155b93854a0ae86bd7e
-SHA256: 3a7aeb50c9ce3b4e2b58f089cb89ccee7bc2191443f8e695de60b63546245b2b
+Filename: debs/Orbit16_1.3.0_rootless_iphoneos-arm64.deb
+Size: 126592
+MD5sum: 4425c1fb20825ba58a5bc9d910e0b641
+SHA1: 2d5a5f7149fdeeb576ec82d476f7dab087aef5c8
+SHA256: 20b5d9eac12d21b04c8587d0be05be3328ccae78f3a1e6010b3fc285c785c151
 Section: Tweaks
 Priority: optional
 Homepage: https://github.com/stefanncm/orbit16
@@ -41,19 +41,19 @@ Name: Orbit16
 Sileodepiction: https://stefanncm.github.io/orbit16/depictions/orbit16.json
 
 Package: com.stefanncm.orbit17
-Version: 1.11.1
-Architecture: iphoneos-arm64e
+Version: 1.12.0
+Architecture: iphoneos-arm64
 Maintainer: stefanncm
 Installed-Size: 1076
 Depends: mobilesubstrate, preferenceloader, firmware (>= 17.0)
 Conflicts: com.local.jynx17, com.local.orbit17
 Replaces: com.local.jynx17, com.local.orbit17
 Provides: com.local.orbit17
-Filename: debs/com.stefanncm.orbit17_1.11.1_iphoneos-arm64e.deb
-Size: 124028
-MD5sum: b5a01a785270e316fec0ed69fa0f546b
-SHA1: 777efcaa635c69221c46de84a32ff06ac99d13c9
-SHA256: 22273f337555b3472992057b9afb88b282e49e5ae00f2fd172a003db8944b469
+Filename: debs/com.stefanncm.orbit17_1.12.0_iphoneos-arm64.deb
+Size: 124648
+MD5sum: 5914d3b4cd81d85c39d55b77195daf39
+SHA1: 73be79986f7cdb4999fa978aed1c1a0cfdbc181d
+SHA256: 065db17f689ae268ad15c45c6087980b8fbb1f5696f130916456fbe5dfe31eb0
 Section: Tweaks
 Priority: optional
 Homepage: https://github.com/stefanncm/Orbit17
@@ -65,19 +65,19 @@ Name: Orbit17
 Sileodepiction: https://stefanncm.github.io/Orbit17/depictions/orbit17.json
 
 Package: com.stefanncm.orbit17
-Version: 1.11.1
-Architecture: iphoneos-arm64
+Version: 1.12.0
+Architecture: iphoneos-arm64e
 Maintainer: stefanncm
 Installed-Size: 1076
 Depends: mobilesubstrate, preferenceloader, firmware (>= 17.0)
 Conflicts: com.local.jynx17, com.local.orbit17
 Replaces: com.local.jynx17, com.local.orbit17
 Provides: com.local.orbit17
-Filename: debs/com.stefanncm.orbit17_1.11.1_iphoneos-arm64.deb
-Size: 124088
-MD5sum: fda2746592f008fe5338337329eb2cb8
-SHA1: 9c4322451e3bcef00cb278077ec51253913645ee
-SHA256: cfad9116168868ea5b6d84141e1c646ac7366b5daa7449e75bd73be8d636789c
+Filename: debs/com.stefanncm.orbit17_1.12.0_iphoneos-arm64e.deb
+Size: 124418
+MD5sum: 31821e7285d4fb365c9390616185b1f4
+SHA1: c02f7e8dc55242f44b42ea8c4cea7b6f597f91f9
+SHA256: 8347035029e1c540031495f6484c93d8d7a72218eb297a82525f8ebd16cb19cb
 Section: Tweaks
 Priority: optional
 Homepage: https://github.com/stefanncm/Orbit17
