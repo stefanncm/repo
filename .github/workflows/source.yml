@@ -24,7 +24,7 @@ jobs:
       - name: Collect packages from each project's own source
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq dpkg-dev apt-utils xz-utils bzip2 zstd >/dev/null
-          mkdir -p site/debs
+          rm -rf site/debs && mkdir -p site/debs   # start empty: only packages still listed below stay in the source
           # read straight from each project's gh-pages branch (no waiting for GitHub Pages to deploy)
           for R in https://raw.githubusercontent.com/stefanncm/orbit/gh-pages https://raw.githubusercontent.com/stefanncm/Rewind17/gh-pages; do
             curl -fsSL "$R/Packages" -o p.txt || { curl -fsSL "$R/Packages.gz" | gunzip > p.txt; } || continue
