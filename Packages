@@ -1,16 +1,16 @@
 Package: com.stefanncm.orbit
-Version: 2.4.4
-Architecture: iphoneos-arm64e
+Version: 2.5.0
+Architecture: iphoneos-arm64
 Maintainer: stefanncm
 Installed-Size: 1288
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
 Conflicts: com.stefanncm.orbit17 (<< 2.0), com.stefanncm.orbit16 (<< 2.0), com.local.orbit17, com.local.jynx17
 Replaces: com.stefanncm.orbit17 (<< 2.0), com.stefanncm.orbit16 (<< 2.0), com.local.orbit17, com.local.jynx17
-Filename: debs/Orbit_2.4.4_roothide_iphoneos-arm64e.deb
-Size: 142266
-MD5sum: efad57276ae306c5437297ec7fc4a182
-SHA1: 6c070acd4690c26da68d75fe6baf7ba50c7a6105
-SHA256: 3baffbeb96b9d01d7969c2e4aba7b6e6b8fcad17e4ea6046ce65699aadb5b711
+Filename: debs/Orbit_2.5.0_rootless_iphoneos-arm64.deb
+Size: 143304
+MD5sum: 19a6fdf337ce078d36f3d9738e30503a
+SHA1: fb8e8baddc306c190eebd74fe8fd425411e98767
+SHA256: b3eaf5f427148fc29f5c0687f6070f80b8153965a434f8f6e70021533272db66
 Section: Tweaks
 Priority: optional
 Homepage: https://github.com/stefanncm/orbit
@@ -22,18 +22,18 @@ Name: Orbit
 Sileodepiction: https://stefanncm.github.io/orbit/depictions/orbit.json
 
 Package: com.stefanncm.orbit
-Version: 2.4.4
-Architecture: iphoneos-arm64
+Version: 2.5.0
+Architecture: iphoneos-arm64e
 Maintainer: stefanncm
 Installed-Size: 1288
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
 Conflicts: com.stefanncm.orbit17 (<< 2.0), com.stefanncm.orbit16 (<< 2.0), com.local.orbit17, com.local.jynx17
 Replaces: com.stefanncm.orbit17 (<< 2.0), com.stefanncm.orbit16 (<< 2.0), com.local.orbit17, com.local.jynx17
-Filename: debs/Orbit_2.4.4_rootless_iphoneos-arm64.deb
-Size: 141876
-MD5sum: ffb43365ffe0bed729a8d078a6cc47dd
-SHA1: 2173857c2a91e36a75984cfe5f63ee50e77788c9
-SHA256: 112a9a5d91e14911c38508158c358a1f2713a2c75bb58e16c059d5c8330bf756
+Filename: debs/Orbit_2.5.0_roothide_iphoneos-arm64e.deb
+Size: 143542
+MD5sum: 8f33f78a98c5bbcc2506fb62971326cd
+SHA1: 360cd2201534ad1dc3c490636c73ef4a47e1dffb
+SHA256: 6eb4ce2e58dadab0eb764812365c7746a7b5654fbf7348d1e3d02b430bf00f15
 Section: Tweaks
 Priority: optional
 Homepage: https://github.com/stefanncm/orbit
