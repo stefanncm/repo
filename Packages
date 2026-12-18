@@ -1,14 +1,14 @@
 Package: com.adhush.tweak
-Version: 1.1.0
+Version: 1.2.0
 Architecture: iphoneos-arm64
 Maintainer: AdHush
 Installed-Size: 268
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, com.opa334.altlist, firmware (>= 15.0)
-Filename: debs/AdHush_1.1.0_rootless_iphoneos-arm64.deb
-Size: 13616
-MD5sum: ce8305080272b12706b2ea4e2890533d
-SHA1: 37d6abe5a23349dc06b8032e59ca5580e8f44996
-SHA256: 19c2153d7d76e788ab2f155fbcff079e6ca9ed93ceed74ebf871a6b3428bf70e
+Filename: debs/AdHush_1.2.0_rootless_iphoneos-arm64.deb
+Size: 16038
+MD5sum: 9606871dbf2b677c7364ea36d70688d8
+SHA1: d9dc1a744fb977a9b23deca6750dc1b78be7318c
+SHA256: 809663af2161fc4f40b9f8009f721c4be6eb936a33cf878e44ab068cbb1a953b
 Section: Tweaks
 Priority: optional
 Description: Keeps Apple Music, YouTube, Spotify and other players going when apps and games show ads. Ad audio is muted, and apps can no longer stop your music. For Dopamine 2 and 3 (rootless and roothide), iOS 15.0 - 18.7.1 and 26.0 - 26.0.1.
@@ -17,16 +17,16 @@ Icon: https://stefanncm.github.io/addhush/icon.png
 Name: AdHush
 
 Package: com.adhush.tweak
-Version: 1.1.0
+Version: 1.2.0
 Architecture: iphoneos-arm64e
 Maintainer: AdHush
 Installed-Size: 268
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, com.opa334.altlist, firmware (>= 15.0)
-Filename: debs/AdHush_1.1.0_roothide_iphoneos-arm64e.deb
-Size: 13548
-MD5sum: cbb889411ea0355b3eb8bd2a2224849a
-SHA1: 2c37b45a52b89714accc9fe3276b81a01acecf4d
-SHA256: d4adacccf5f8a25cb7414955a49a16550462b66654610a28308e71bee5e3f8ab
+Filename: debs/AdHush_1.2.0_roothide_iphoneos-arm64e.deb
+Size: 15982
+MD5sum: 19639aa04b2600dd1f5cc9d9b042d3b8
+SHA1: 0c3d002b5abf49f3513c068c3513d2e437bf9acb
+SHA256: 46e0b0817a887a84b2638be5ba047a6a09a4d4b20c42f25479f017f2bb9589a3
 Section: Tweaks
 Priority: optional
 Description: Keeps Apple Music, YouTube, Spotify and other players going when apps and games show ads. Ad audio is muted, and apps can no longer stop your music. For Dopamine 2 and 3 (rootless and roothide), iOS 15.0 - 18.7.1 and 26.0 - 26.0.1.
