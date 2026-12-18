@@ -1,6 +1,6 @@
 name: Update Sileo source
 
-# https://stefanncm.github.io/repo/ : Orbit (Tweaks), Rewind17 (Applications)
+# https://stefanncm.github.io/repo/ : Orbit, AdHush (Tweaks), Rewind17 (Applications)
 on:
   workflow_dispatch:   # manual only: Actions -> Update Sileo source -> Run workflow
 
@@ -32,6 +32,11 @@ jobs:
               [ -f "site/debs/$(basename "$f")" ] || curl -fsSL "$R/$f" -o "site/debs/$(basename "$f")" || true
             done
           done
+          # AdHush has no Sileo source of its own: take the prebuilt debs from its repo (main branch, prebuilt/)
+          curl -fsSL https://api.github.com/repos/stefanncm/addhush/contents/prebuilt?ref=main \
+            | jq -r '.[] | select(.name | endswith(".deb")) | .download_url' | while read u; do
+              curl -fsSL "$u" -o "site/debs/$(basename "$u")" || true
+            done || true
           # keep only the newest version of each package, per architecture (each has a rootless and a RootHide deb)
           for f in site/debs/*.deb; do
             echo "$(dpkg-deb -f "$f" Package)|$(dpkg-deb -f "$f" Architecture)|$(dpkg-deb -f "$f" Version)|$f"
@@ -43,8 +48,8 @@ jobs:
           cp static/CydiaIcon.png static/index.html site/
           touch site/.nojekyll
           cd site
-          # Section per package: Orbit under Tweaks, Rewind17 under Applications
-          printf 'com.stefanncm.orbit optional Tweaks\ncom.stefanncm.rewind17 optional Applications\n' > ../override
+          # Section per package: Orbit and AdHush under Tweaks, Rewind17 under Applications
+          printf 'com.stefanncm.orbit optional Tweaks\ncom.adhush.tweak optional Tweaks\ncom.stefanncm.rewind17 optional Applications\n' > ../override
           dpkg-scanpackages -m debs ../override > Packages
           gzip -9kf Packages; bzip2 -9kf Packages; xz -9kf Packages; zstd -19 -qf Packages -o Packages.zst
           rm -f Release && apt-ftparchive -c ../static/repo.conf release . > ../Release.tmp && mv ../Release.tmp Release
