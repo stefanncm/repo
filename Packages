@@ -1,16 +1,16 @@
 Package: com.stefanncm.orbit
-Version: 2.3.1
+Version: 2.3.2
 Architecture: iphoneos-arm64e
 Maintainer: stefanncm
 Installed-Size: 1104
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
 Conflicts: com.stefanncm.orbit17 (<< 2.0), com.stefanncm.orbit16 (<< 2.0), com.local.orbit17, com.local.jynx17
 Replaces: com.stefanncm.orbit17 (<< 2.0), com.stefanncm.orbit16 (<< 2.0), com.local.orbit17, com.local.jynx17
-Filename: debs/Orbit_2.3.1_roothide_iphoneos-arm64e.deb
-Size: 137566
-MD5sum: daf9eedeef786d5f7d4b158d575b7524
-SHA1: 6c06b6f2a4c2b99a76f288153936d1d1c6087549
-SHA256: e3291c3d0d908322b45e5d132684d4bf7ec2338cbe562d5360d3d88a9de5dac1
+Filename: debs/Orbit_2.3.2_roothide_iphoneos-arm64e.deb
+Size: 137564
+MD5sum: 7a177447e305a41e4f7325a7d87f1880
+SHA1: 9f5d5741b04e8f6a5e15f6edc37993611b2faf96
+SHA256: a4a0663ec6607e71d6919ca840e48e3d5995368e615dd4e79ed3b3c56e45adb9
 Section: Tweaks
 Priority: optional
 Homepage: https://github.com/stefanncm/orbit
@@ -22,18 +22,18 @@ Name: Orbit
 Sileodepiction: https://stefanncm.github.io/orbit/depictions/orbit.json
 
 Package: com.stefanncm.orbit
-Version: 2.3.1
+Version: 2.3.2
 Architecture: iphoneos-arm64
 Maintainer: stefanncm
 Installed-Size: 1104
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
 Conflicts: com.stefanncm.orbit17 (<< 2.0), com.stefanncm.orbit16 (<< 2.0), com.local.orbit17, com.local.jynx17
 Replaces: com.stefanncm.orbit17 (<< 2.0), com.stefanncm.orbit16 (<< 2.0), com.local.orbit17, com.local.jynx17
-Filename: debs/Orbit_2.3.1_rootless_iphoneos-arm64.deb
-Size: 137880
-MD5sum: 953073e394fb55f7023c3858828473a9
-SHA1: 8f6fe65ed4290def03b727c33c906d81238e0e16
-SHA256: 09267e48603a2ffb38b06da0bd3ecbfe42a8f7f1c65aecea9b11a1b729008a5e
+Filename: debs/Orbit_2.3.2_rootless_iphoneos-arm64.deb
+Size: 137792
+MD5sum: 263a0f53833f9747a9a83564eee4f655
+SHA1: ef6b5f2f1ae4ca055ae68bf68828a50cac291f2f
+SHA256: d8cb38011542e3e8a21352efd34506bdad048bc5c7a3c7d77a2659cc9e2c79a1
 Section: Tweaks
 Priority: optional
 Homepage: https://github.com/stefanncm/orbit
