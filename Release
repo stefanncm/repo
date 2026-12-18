@@ -1,33 +1,33 @@
 Architectures: iphoneos-arm64 iphoneos-arm64e
 Codename: ios
 Components: main
-Date: Fri, 18 Dec 2026 10:09:31 +0000
+Date: Fri, 18 Dec 2026 11:56:36 +0000
 Description: Free tweaks and apps by stefanncm: Orbit and Rewind17
 Label: stefanncm's Repo
 Origin: stefanncm's Repo
 Suite: stable
 Version: 1.0
 MD5Sum:
- 4125614080a70220db5a0b8a1829e47f             4262 Packages
- 1fc8b00d7f8a83b4388fd6f62f096c24             1369 Packages.bz2
- b3230d96857252e00c2bf5fe11472fcb             1183 Packages.gz
- cc86bdf0f35c4cc0e05bc3bb161254e7             1224 Packages.xz
- 18dee06dcb7729b1f026d4f32b396107             1150 Packages.zst
+ 95b654ce0d5e8b3c801c867359c0641f             4262 Packages
+ 26f1a51279ac18ca21f7748ca2e38e62             1366 Packages.bz2
+ ca85b6e89b805be9779c69320c53be39             1184 Packages.gz
+ 81c81be44567d3a8bb8bd638628b7c80             1224 Packages.xz
+ d7f363e5b84ed33a8ecfead489f2a9bc             1156 Packages.zst
 SHA1:
- c81f10d00de6181f3c62ca4dbeae4e6d70bdfa90             4262 Packages
- a3228a79e4359eef18b2212a096bbfacdc3e5eca             1369 Packages.bz2
- 25879250309e795261699bf874ea0c6387c513a8             1183 Packages.gz
- 374fdbd3689b6851fe215af7a8881facf24ee92f             1224 Packages.xz
- 06f8951443f6cd44017b818b923b126438fb0dd4             1150 Packages.zst
+ e5e3b2b425b8ec8b4e542dc4cfec4cf7ac214923             4262 Packages
+ 3e076aeb62e93660e1d6d2fb3adb89e11f01a244             1366 Packages.bz2
+ 5e4b4475f7bd4829ab7988ff0df4a6d1661a43aa             1184 Packages.gz
+ 73d630414d772c73a85bc22c9a8c30f8d6c9d03b             1224 Packages.xz
+ d1dec50c0fce84361219ea37d053ff2e5fae8b28             1156 Packages.zst
 SHA256:
- d0dbd31fa1df861ca3658f7465ca803ff20bef22596742edd6294979b4c00db2             4262 Packages
- 0bf5cfb6d3f46d4a42d55c66d15ca2f41fe4c25ac8d2d23fd0c3420e40a5134e             1369 Packages.bz2
- 775fcb87c99eb41c62185773b88d695a2771a53ce1ad30fc3806cfb56b0ba725             1183 Packages.gz
- 2d43c9addce00109afc38aed51b6ad6c0cb2986bc7656a9875bcfc822fcb6403             1224 Packages.xz
- 03cd2cea173eba2036ea4584d015fe0001780fd405750d165f381288d777fafe             1150 Packages.zst
+ bca80c3c4d12501f8dc52ffd4c20ad104280dcd3330624af32b78f607a08e83e             4262 Packages
+ 24452320ad7ef8f775a7b2dc6956562991ae125b411c776c3b307676002ab10a             1366 Packages.bz2
+ 0e07aae01a7f616d6fe52f010e2bfd19a94c8e0c338e09a04a54ca1729aee14d             1184 Packages.gz
+ 1d363c81102124dea5cf43f72bb4e9a6a49bccb8eda27adb07e4d11d09da5892             1224 Packages.xz
+ 938fb1af6ef73e520cb1a290f314c98fb9e5d2fb9a8879a17fc3610d2dd75680             1156 Packages.zst
 SHA512:
- fe33122042ceda6b002dc23cbc6543a7f56b90f4acfae4523bef51f08efc8fb11ed93288cae6013321b12b9bd2439b7f9dd738d267c4b475de458b3d75c03c66             4262 Packages
- 8b194f6c6f4635a8f6a9cb385729a52717c4cd1964ebd82ed65ae812428519101afaf6cfc903c153d0eddcaba44b41966181fb93566f87c1711de357b59746d4             1369 Packages.bz2
- 1a9016fa83a18542d31df90050a780c6a84d6dd4b2d91427e81b6831d5cce5cc6f4e70781b17b190827366de914b8b859e87689eca5335b44b6c647c83c8866b             1183 Packages.gz
- 8a309a1cebd3271fdabac36e8900766a189f2ba10be1e2dab61aeae4bb77ddc236b8c7c652108f233ed24e0b4f52fc28d9250625190f642f5494157176b070f7             1224 Packages.xz
- 750df00cbace8a4c45a7224337e5fa4a727826f998acd42ef3e436b83255670fb0bb5d163ead7f87f3ee35dbf32abf52b0f07c6f2d8492aff6fca12bf6ae9d42             1150 Packages.zst
+ 4e4cbb0a7e7cf0c58b28d543c0e36fa94af1667b468d7d0e226711e18d6034e41f982358b46a76b1296eabeed900343ac2ef0bfa60a9d1fcc48a6617588eae8f             4262 Packages
+ c54794b145de5ea1d72289d46f434d841b9350da666b389b01db77ea2d480f73aa6ef23929f84832d834d861b0258b0e7606ed98c6e535d18c6d2ff3e756687d             1366 Packages.bz2
+ 17422c975c86909406423d118b15ddb695b2a51c9fdf5b0756896e54901297307f7486dcbbf40b5627801a8e1fbf39d0019aa5e0183a14d350c8fd93fe7340a3             1184 Packages.gz
+ 00c45b5a4b9c9bca1840d644e9a0bf22e72a84b605d0372b74932ea7545bb2f24decbffc49efeeab3a48bd8f8d242438ab74a9d591e69576ea110b1611435ded             1224 Packages.xz
+ 0aad70349d47c51426c2640922af84805ddd2d15c6699deb66bbbca4e233f0d007a81552a9a223c56f3b6b141c06a7b6ae97fe896f322c11af26fbd2d4d6bc05             1156 Packages.zst
