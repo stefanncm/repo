@@ -2,34 +2,36 @@ Package: com.adhush.tweak
 Version: 1.1.0
 Architecture: iphoneos-arm64
 Maintainer: AdHush
-Installed-Size: 300
+Installed-Size: 268
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, com.opa334.altlist, firmware (>= 15.0)
-Filename: debs/com.adhush.tweak_1.1.0_iphoneos-arm64.deb
-Size: 14398
-MD5sum: 131f04063800b62426fd2e907c92de18
-SHA1: a349ed6eca28b100b0e97dfa2afa4a42bd3072c6
-SHA256: 4a9ed2ce1815a64d2e532b6f20a90c4c999e9c2a2f248042b01ac43e2fc59f69
+Filename: debs/AdHush_1.1.0_rootless_iphoneos-arm64.deb
+Size: 13616
+MD5sum: ce8305080272b12706b2ea4e2890533d
+SHA1: 37d6abe5a23349dc06b8032e59ca5580e8f44996
+SHA256: 19c2153d7d76e788ab2f155fbcff079e6ca9ed93ceed74ebf871a6b3428bf70e
 Section: Tweaks
 Priority: optional
 Description: Keeps Apple Music, YouTube, Spotify and other players going when apps and games show ads. Ad audio is muted, and apps can no longer stop your music. For Dopamine 2 and 3 (rootless and roothide), iOS 15.0 - 18.7.1 and 26.0 - 26.0.1.
 Author: AdHush
+Icon: https://stefanncm.github.io/addhush/icon.png
 Name: AdHush
 
 Package: com.adhush.tweak
 Version: 1.1.0
 Architecture: iphoneos-arm64e
 Maintainer: AdHush
-Installed-Size: 300
+Installed-Size: 268
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, com.opa334.altlist, firmware (>= 15.0)
-Filename: debs/com.adhush.tweak_1.1.0_iphoneos-arm64e.deb
-Size: 14342
-MD5sum: 71315ba32f8076b32ecd2e690a34b928
-SHA1: 2288c98c6593a45631c4864c4909df0e37541b8e
-SHA256: 4034451803c4b6f9f02e253a64cafa17227dfe2e8fe834a75ae0383563c5be67
+Filename: debs/AdHush_1.1.0_roothide_iphoneos-arm64e.deb
+Size: 13548
+MD5sum: cbb889411ea0355b3eb8bd2a2224849a
+SHA1: 2c37b45a52b89714accc9fe3276b81a01acecf4d
+SHA256: d4adacccf5f8a25cb7414955a49a16550462b66654610a28308e71bee5e3f8ab
 Section: Tweaks
 Priority: optional
 Description: Keeps Apple Music, YouTube, Spotify and other players going when apps and games show ads. Ad audio is muted, and apps can no longer stop your music. For Dopamine 2 and 3 (rootless and roothide), iOS 15.0 - 18.7.1 and 26.0 - 26.0.1.
 Author: AdHush
+Icon: https://stefanncm.github.io/addhush/icon.png
 Name: AdHush
 
 Package: com.stefanncm.orbit
