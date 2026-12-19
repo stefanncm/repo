@@ -26,7 +26,7 @@ jobs:
           sudo apt-get update -qq && sudo apt-get install -y -qq dpkg-dev apt-utils xz-utils bzip2 zstd >/dev/null
           rm -rf site/debs && mkdir -p site/debs   # start empty: only packages still listed below stay in the source
           # read straight from each project's gh-pages branch (no waiting for GitHub Pages to deploy)
-          for R in https://raw.githubusercontent.com/stefanncm/orbit/gh-pages https://raw.githubusercontent.com/stefanncm/adhush/gh-pages https://raw.githubusercontent.com/stefanncm/Rewind17/gh-pages; do
+          for R in https://raw.githubusercontent.com/stefanncm/orbit/gh-pages https://raw.githubusercontent.com/stefanncm/adhush/gh-pages https://raw.githubusercontent.com/stefanncm/wamods/gh-pages https://raw.githubusercontent.com/stefanncm/Rewind17/gh-pages; do
             curl -fsSL "$R/Packages" -o p.txt || { curl -fsSL "$R/Packages.gz" | gunzip > p.txt; } || continue
             grep '^Filename:' p.txt | awk '{print $2}' | while read f; do
               [ -f "site/debs/$(basename "$f")" ] || curl -fsSL "$R/$f" -o "site/debs/$(basename "$f")" || true
@@ -44,7 +44,7 @@ jobs:
           touch site/.nojekyll
           cd site
           # Section per package: Orbit and AdHush under Tweaks, Rewind17 under Applications
-          printf 'com.stefanncm.orbit optional Tweaks\ncom.adhush.tweak optional Tweaks\ncom.stefanncm.rewind17 optional Applications\n' > ../override
+          printf 'com.stefanncm.orbit optional Tweaks\ncom.adhush.tweak optional Tweaks\ncom.stefanncm.wamods optional Tweaks\ncom.stefanncm.rewind17 optional Applications\n' > ../override
           dpkg-scanpackages -m debs ../override > Packages
           gzip -9kf Packages; bzip2 -9kf Packages; xz -9kf Packages; zstd -19 -qf Packages -o Packages.zst
           rm -f Release && apt-ftparchive -c ../static/repo.conf release . > ../Release.tmp && mv ../Release.tmp Release
