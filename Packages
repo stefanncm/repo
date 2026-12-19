@@ -1,23 +1,5 @@
 Package: com.adhush.tweak
 Version: 1.2.1
-Architecture: iphoneos-arm64
-Maintainer: AdHush
-Installed-Size: 268
-Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, com.opa334.altlist, firmware (>= 15.0)
-Filename: debs/AdHush_1.2.1_rootless_iphoneos-arm64.deb
-Size: 16076
-MD5sum: b06ba9841329e49c45d5602dc693d88c
-SHA1: d92b9468e2e0e723d1e3c4ea7520f330b7e35e17
-SHA256: fe2480986da3e780df99b6bccde483c4691bd9831bd1a45a5b0f6eae4cba95fd
-Section: Tweaks
-Priority: optional
-Description: Keeps Apple Music, YouTube, Spotify and other players going when apps and games show ads. Ad audio is muted or turned down, and apps can no longer stop your music. For Dopamine rootless and roothide on iOS 15.0 - 17.3.1 (tested on 15.6, 16.2, 16.5.1 and 17.3.1).
-Author: AdHush
-Icon: https://stefanncm.github.io/adhush/icon.png
-Name: AdHush
-
-Package: com.adhush.tweak
-Version: 1.2.1
 Architecture: iphoneos-arm64e
 Maintainer: AdHush
 Installed-Size: 268
@@ -34,28 +16,23 @@ Author: AdHush
 Icon: https://stefanncm.github.io/adhush/icon.png
 Name: AdHush
 
-Package: com.stefanncm.orbit
-Version: 2.7.4
-Architecture: iphoneos-arm64e
-Maintainer: stefanncm
-Installed-Size: 1084
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Conflicts: com.stefanncm.orbit17 (<< 2.0), com.stefanncm.orbit16 (<< 2.0), com.local.orbit17, com.local.jynx17
-Replaces: com.stefanncm.orbit17 (<< 2.0), com.stefanncm.orbit16 (<< 2.0), com.local.orbit17, com.local.jynx17
-Filename: debs/Orbit_2.7.4_roothide_iphoneos-arm64e.deb
-Size: 125096
-MD5sum: d16091ab7a83b77b4db9ea1fca5721aa
-SHA1: 16ad7a4d3a1aa11453204782450ec03e358ea4a8
-SHA256: ec9f480f5857257abf6f37338515ad80d405685e8ef7276a3e5e2ea04f444426
+Package: com.adhush.tweak
+Version: 1.2.1
+Architecture: iphoneos-arm64
+Maintainer: AdHush
+Installed-Size: 268
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, com.opa334.altlist, firmware (>= 15.0)
+Filename: debs/AdHush_1.2.1_rootless_iphoneos-arm64.deb
+Size: 16076
+MD5sum: b06ba9841329e49c45d5602dc693d88c
+SHA1: d92b9468e2e0e723d1e3c4ea7520f330b7e35e17
+SHA256: fe2480986da3e780df99b6bccde483c4691bd9831bd1a45a5b0f6eae4cba95fd
 Section: Tweaks
 Priority: optional
-Homepage: https://github.com/stefanncm/orbit
-Description: All-in-one tweak for iOS 15, 16 and 17 (Dopamine rootless and RootHide): Lock Screen, Phone, SpringBoard, App Switcher, Control Center, WhatsApp, Settings grouping and more, with backup and restore. Replaces Orbit16 and Orbit17 and keeps their settings.
-Author: stefanncm
-Depiction: https://stefanncm.github.io/orbit/depictions/orbit.html
-Icon: https://stefanncm.github.io/orbit/orbit-icon.png
-Name: Orbit
-Sileodepiction: https://stefanncm.github.io/orbit/depictions/orbit.json
+Description: Keeps Apple Music, YouTube, Spotify and other players going when apps and games show ads. Ad audio is muted or turned down, and apps can no longer stop your music. For Dopamine rootless and roothide on iOS 15.0 - 17.3.1 (tested on 15.6, 16.2, 16.5.1 and 17.3.1).
+Author: AdHush
+Icon: https://stefanncm.github.io/adhush/icon.png
+Name: AdHush
 
 Package: com.stefanncm.orbit
 Version: 2.7.4
@@ -70,6 +47,29 @@ Size: 125720
 MD5sum: d6b7876ee9bcc65cd8b56cc1b62c4bd3
 SHA1: 09b8370cb1392bc758a80a66782ff3afefa45139
 SHA256: e6faa40639bcb845a99d6a7f930f3588093aa9fb92855bd0597cb9c3d2a06ef1
+Section: Tweaks
+Priority: optional
+Homepage: https://github.com/stefanncm/orbit
+Description: All-in-one tweak for iOS 15, 16 and 17 (Dopamine rootless and RootHide): Lock Screen, Phone, SpringBoard, App Switcher, Control Center, WhatsApp, Settings grouping and more, with backup and restore. Replaces Orbit16 and Orbit17 and keeps their settings.
+Author: stefanncm
+Depiction: https://stefanncm.github.io/orbit/depictions/orbit.html
+Icon: https://stefanncm.github.io/orbit/orbit-icon.png
+Name: Orbit
+Sileodepiction: https://stefanncm.github.io/orbit/depictions/orbit.json
+
+Package: com.stefanncm.orbit
+Version: 2.7.4
+Architecture: iphoneos-arm64e
+Maintainer: stefanncm
+Installed-Size: 1084
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Conflicts: com.stefanncm.orbit17 (<< 2.0), com.stefanncm.orbit16 (<< 2.0), com.local.orbit17, com.local.jynx17
+Replaces: com.stefanncm.orbit17 (<< 2.0), com.stefanncm.orbit16 (<< 2.0), com.local.orbit17, com.local.jynx17
+Filename: debs/Orbit_2.7.4_roothide_iphoneos-arm64e.deb
+Size: 125096
+MD5sum: d16091ab7a83b77b4db9ea1fca5721aa
+SHA1: 16ad7a4d3a1aa11453204782450ec03e358ea4a8
+SHA256: ec9f480f5857257abf6f37338515ad80d405685e8ef7276a3e5e2ea04f444426
 Section: Tweaks
 Priority: optional
 Homepage: https://github.com/stefanncm/orbit
@@ -121,4 +121,46 @@ Depiction: https://stefanncm.github.io/rewind17/depictions/rewind17.html
 Icon: https://stefanncm.github.io/rewind17/icon.png
 Name: Rewind17
 Sileodepiction: https://stefanncm.github.io/rewind17/depictions/rewind17.json
+
+Package: com.stefanncm.wamods
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: stefanncm
+Installed-Size: 400
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: debs/WAMods_1.0.0_rootless_iphoneos-arm64.deb
+Size: 32806
+MD5sum: 79fafd2ae0cb3c52f2def5bcc289dcdb
+SHA1: 17bb5b2ccbd3d42c62685a386d19a948467e8933
+SHA256: 3cfe0c0f55eb20c0a1bfd28c8a4ba15f7a7afdf3ab8c1125b2eaf48c67b752fe
+Section: Tweaks
+Priority: optional
+Homepage: https://github.com/stefanncm/wamods
+Description: WhatsApp mods for iOS 15, 16 and 17 (Dopamine rootless and RootHide): hide the Updates and Communities tabs, hide the Meta AI and AI character buttons, reorder the tabs.
+Author: stefanncm
+Depiction: https://stefanncm.github.io/wamods/depictions/wamods.html
+Icon: https://stefanncm.github.io/wamods/icon.png
+Name: WAMods
+Sileodepiction: https://stefanncm.github.io/wamods/depictions/wamods.json
+
+Package: com.stefanncm.wamods
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Maintainer: stefanncm
+Installed-Size: 400
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: debs/WAMods_1.0.0_roothide_iphoneos-arm64e.deb
+Size: 32718
+MD5sum: d9a713fc56b4425e3909045b7ce9284d
+SHA1: 85a0c0912d1eceb95eea310454f61cd2fc8ffcc4
+SHA256: 444d32f7683078414317b31c091617256c11953fbf535c07863b2149966bacf8
+Section: Tweaks
+Priority: optional
+Homepage: https://github.com/stefanncm/wamods
+Description: WhatsApp mods for iOS 15, 16 and 17 (Dopamine rootless and RootHide): hide the Updates and Communities tabs, hide the Meta AI and AI character buttons, reorder the tabs.
+Author: stefanncm
+Depiction: https://stefanncm.github.io/wamods/depictions/wamods.html
+Icon: https://stefanncm.github.io/wamods/icon.png
+Name: WAMods
+Sileodepiction: https://stefanncm.github.io/wamods/depictions/wamods.json
 
