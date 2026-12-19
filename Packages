@@ -35,22 +35,22 @@ Icon: https://stefanncm.github.io/adhush/icon.png
 Name: AdHush
 
 Package: com.stefanncm.orbit
-Version: 2.7.4
+Version: 2.7.5
 Architecture: iphoneos-arm64
 Maintainer: stefanncm
-Installed-Size: 1084
+Installed-Size: 1028
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
 Conflicts: com.stefanncm.orbit17 (<< 2.0), com.stefanncm.orbit16 (<< 2.0), com.local.orbit17, com.local.jynx17
 Replaces: com.stefanncm.orbit17 (<< 2.0), com.stefanncm.orbit16 (<< 2.0), com.local.orbit17, com.local.jynx17
-Filename: debs/Orbit_2.7.4_rootless_iphoneos-arm64.deb
-Size: 125720
-MD5sum: d6b7876ee9bcc65cd8b56cc1b62c4bd3
-SHA1: 09b8370cb1392bc758a80a66782ff3afefa45139
-SHA256: e6faa40639bcb845a99d6a7f930f3588093aa9fb92855bd0597cb9c3d2a06ef1
+Filename: debs/Orbit_2.7.5_rootless_iphoneos-arm64.deb
+Size: 118334
+MD5sum: af4c3bd0b241c562cf0583b7ad5ab4a7
+SHA1: 4a197eed3f3e735f046f0049724dd2eafef852e4
+SHA256: bbf8d501774defda7dd780aeb55cc6523cc8fc264921e7310dda9b4c51167ad7
 Section: Tweaks
 Priority: optional
 Homepage: https://github.com/stefanncm/orbit
-Description: All-in-one tweak for iOS 15, 16 and 17 (Dopamine rootless and RootHide): Lock Screen, Phone, SpringBoard, App Switcher, Control Center, WhatsApp, Settings grouping and more, with backup and restore. Replaces Orbit16 and Orbit17 and keeps their settings.
+Description: All-in-one tweak for iOS 15, 16 and 17 (Dopamine rootless and RootHide): Lock Screen, Phone, SpringBoard, App Switcher, Control Center, Settings grouping and more, with backup and restore. Replaces Orbit16 and Orbit17 and keeps their settings.
 Author: stefanncm
 Depiction: https://stefanncm.github.io/orbit/depictions/orbit.html
 Icon: https://stefanncm.github.io/orbit/orbit-icon.png
@@ -58,22 +58,22 @@ Name: Orbit
 Sileodepiction: https://stefanncm.github.io/orbit/depictions/orbit.json
 
 Package: com.stefanncm.orbit
-Version: 2.7.4
+Version: 2.7.5
 Architecture: iphoneos-arm64e
 Maintainer: stefanncm
-Installed-Size: 1084
+Installed-Size: 1028
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
 Conflicts: com.stefanncm.orbit17 (<< 2.0), com.stefanncm.orbit16 (<< 2.0), com.local.orbit17, com.local.jynx17
 Replaces: com.stefanncm.orbit17 (<< 2.0), com.stefanncm.orbit16 (<< 2.0), com.local.orbit17, com.local.jynx17
-Filename: debs/Orbit_2.7.4_roothide_iphoneos-arm64e.deb
-Size: 125096
-MD5sum: d16091ab7a83b77b4db9ea1fca5721aa
-SHA1: 16ad7a4d3a1aa11453204782450ec03e358ea4a8
-SHA256: ec9f480f5857257abf6f37338515ad80d405685e8ef7276a3e5e2ea04f444426
+Filename: debs/Orbit_2.7.5_roothide_iphoneos-arm64e.deb
+Size: 118312
+MD5sum: 65c0a67b28619ef12c1cd8e6da8fca63
+SHA1: 87dd4c6020e2abc7b6ab787872b026a66c1711b5
+SHA256: 9b53ca5945bf3ed52f9caa092eec3335a6d36be17c1e240e659ceff7ace88895
 Section: Tweaks
 Priority: optional
 Homepage: https://github.com/stefanncm/orbit
-Description: All-in-one tweak for iOS 15, 16 and 17 (Dopamine rootless and RootHide): Lock Screen, Phone, SpringBoard, App Switcher, Control Center, WhatsApp, Settings grouping and more, with backup and restore. Replaces Orbit16 and Orbit17 and keeps their settings.
+Description: All-in-one tweak for iOS 15, 16 and 17 (Dopamine rootless and RootHide): Lock Screen, Phone, SpringBoard, App Switcher, Control Center, Settings grouping and more, with backup and restore. Replaces Orbit16 and Orbit17 and keeps their settings.
 Author: stefanncm
 Depiction: https://stefanncm.github.io/orbit/depictions/orbit.html
 Icon: https://stefanncm.github.io/orbit/orbit-icon.png
@@ -123,16 +123,16 @@ Name: Rewind17
 Sileodepiction: https://stefanncm.github.io/rewind17/depictions/rewind17.json
 
 Package: com.stefanncm.wamods
-Version: 1.1.1
+Version: 1.1.2
 Architecture: iphoneos-arm64e
 Maintainer: stefanncm
-Installed-Size: 404
+Installed-Size: 408
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Filename: debs/WAMods_1.1.1_roothide_iphoneos-arm64e.deb
-Size: 38368
-MD5sum: 04edb45eeefd0c669955a71abed273ed
-SHA1: e2d337ddd75f7c3b57d9a7ecf8a3cd3f6ec0a91a
-SHA256: 954f950706c7daf8bb5cf88dbf773c8724438b3ef059f4a49ffee50b012ad77c
+Filename: debs/WAMods_1.1.2_roothide_iphoneos-arm64e.deb
+Size: 38998
+MD5sum: 9bd35762c5a57cf9f4d4c17c62cf0b59
+SHA1: 0ea4c92f422f46d4289d4912fb97e9e449021fc3
+SHA256: 6d307a23975d7c84ffb7e44396535e851d88b4a50fa9677158078386545e8d42
 Section: Tweaks
 Priority: optional
 Homepage: https://github.com/stefanncm/wamods
@@ -144,16 +144,16 @@ Name: WAMods
 Sileodepiction: https://stefanncm.github.io/wamods/depictions/wamods.json
 
 Package: com.stefanncm.wamods
-Version: 1.1.1
+Version: 1.1.2
 Architecture: iphoneos-arm64
 Maintainer: stefanncm
-Installed-Size: 404
+Installed-Size: 408
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Filename: debs/WAMods_1.1.1_rootless_iphoneos-arm64.deb
-Size: 38438
-MD5sum: e84638e6dbe04582b2b4a9236f8d445a
-SHA1: 3d2e9376eae90fd26e2b5997aa93c646c65c8baa
-SHA256: 0057a25012502487da1cbbf799f98f2d91bd1d363194231e25e06c2a8efceb7a
+Filename: debs/WAMods_1.1.2_rootless_iphoneos-arm64.deb
+Size: 39050
+MD5sum: 28cc64d3414c1a065f5ac90a29eff9a9
+SHA1: 53703c75a50c4547fd6df9c283a629d137e38fed
+SHA256: b3518e8334efa2ff1b530fc5d17990f5b725f43abaa02aedd5cc4a4d30cd8a45
 Section: Tweaks
 Priority: optional
 Homepage: https://github.com/stefanncm/wamods
