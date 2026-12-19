@@ -35,18 +35,18 @@ Icon: https://stefanncm.github.io/adhush/icon.png
 Name: AdHush
 
 Package: com.stefanncm.orbit
-Version: 2.7.0
-Architecture: iphoneos-arm64
+Version: 2.7.1
+Architecture: iphoneos-arm64e
 Maintainer: stefanncm
 Installed-Size: 1088
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
 Conflicts: com.stefanncm.orbit17 (<< 2.0), com.stefanncm.orbit16 (<< 2.0), com.local.orbit17, com.local.jynx17
 Replaces: com.stefanncm.orbit17 (<< 2.0), com.stefanncm.orbit16 (<< 2.0), com.local.orbit17, com.local.jynx17
-Filename: debs/Orbit_2.7.0_rootless_iphoneos-arm64.deb
-Size: 126736
-MD5sum: c74ab159a1f468c08cbd72fe8f6d21d3
-SHA1: 80673589a0df01785a32c75137dc0ff0a12e269f
-SHA256: 57bbcd73ca3ccd51319f7e178a45570ddadab9f52e69fb0a3209677d10076887
+Filename: debs/Orbit_2.7.1_roothide_iphoneos-arm64e.deb
+Size: 127210
+MD5sum: cc0fb4b466c1ba69099eeeb4f29802eb
+SHA1: 8372633218804de1ea66a6ed5dd26720501a5d22
+SHA256: 1e9578eb32bc452748e259e8d09d235fe21d0071a82f8b9dcd3a6c29b7a48e69
 Section: Tweaks
 Priority: optional
 Homepage: https://github.com/stefanncm/orbit
@@ -58,18 +58,18 @@ Name: Orbit
 Sileodepiction: https://stefanncm.github.io/orbit/depictions/orbit.json
 
 Package: com.stefanncm.orbit
-Version: 2.7.0
-Architecture: iphoneos-arm64e
+Version: 2.7.1
+Architecture: iphoneos-arm64
 Maintainer: stefanncm
 Installed-Size: 1088
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
 Conflicts: com.stefanncm.orbit17 (<< 2.0), com.stefanncm.orbit16 (<< 2.0), com.local.orbit17, com.local.jynx17
 Replaces: com.stefanncm.orbit17 (<< 2.0), com.stefanncm.orbit16 (<< 2.0), com.local.orbit17, com.local.jynx17
-Filename: debs/Orbit_2.7.0_roothide_iphoneos-arm64e.deb
-Size: 126958
-MD5sum: df74f6c0d20f16993ebfbf7851671ab7
-SHA1: 3c8845615a089bd4f58b0f173212760d53613fa8
-SHA256: 2eee40cb7fec78109d471d7a018228aafbb974cefc3b68d279ba3fd8563bf261
+Filename: debs/Orbit_2.7.1_rootless_iphoneos-arm64.deb
+Size: 127324
+MD5sum: 6cde8b361fd2911fc30dac1d08489100
+SHA1: d0e5fb320564f95daaaa2c9e2bb431dc9475a482
+SHA256: 3a6d71302df837abce826282e86e02b60a0cb5d15f3d9fa8fa15b4ab293873fc
 Section: Tweaks
 Priority: optional
 Homepage: https://github.com/stefanncm/orbit
