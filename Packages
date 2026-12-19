@@ -123,16 +123,16 @@ Name: Rewind17
 Sileodepiction: https://stefanncm.github.io/rewind17/depictions/rewind17.json
 
 Package: com.stefanncm.wamods
-Version: 1.1.0
+Version: 1.1.1
 Architecture: iphoneos-arm64e
 Maintainer: stefanncm
 Installed-Size: 404
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Filename: debs/WAMods_1.1.0_roothide_iphoneos-arm64e.deb
-Size: 37094
-MD5sum: ad48b0a0391e973ed34c05a855871f4a
-SHA1: 02fc0fd1b2834fdd0c0cd123f940a12767b21ff3
-SHA256: 55a40214daf5fc311d312189dd935ae99cbfafde2f51d797389233084b328b84
+Filename: debs/WAMods_1.1.1_roothide_iphoneos-arm64e.deb
+Size: 38368
+MD5sum: 04edb45eeefd0c669955a71abed273ed
+SHA1: e2d337ddd75f7c3b57d9a7ecf8a3cd3f6ec0a91a
+SHA256: 954f950706c7daf8bb5cf88dbf773c8724438b3ef059f4a49ffee50b012ad77c
 Section: Tweaks
 Priority: optional
 Homepage: https://github.com/stefanncm/wamods
@@ -144,16 +144,16 @@ Name: WAMods
 Sileodepiction: https://stefanncm.github.io/wamods/depictions/wamods.json
 
 Package: com.stefanncm.wamods
-Version: 1.1.0
+Version: 1.1.1
 Architecture: iphoneos-arm64
 Maintainer: stefanncm
 Installed-Size: 404
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Filename: debs/WAMods_1.1.0_rootless_iphoneos-arm64.deb
-Size: 37168
-MD5sum: 28debf62de2ab8855df6a183265f5928
-SHA1: 9c1d398d98e8a94fb5700ec1625a903f9d5a970e
-SHA256: fe775d5181e1fa838a639a97bdf48986f2814d5852c4ce58b898fa3c8bd922ca
+Filename: debs/WAMods_1.1.1_rootless_iphoneos-arm64.deb
+Size: 38438
+MD5sum: e84638e6dbe04582b2b4a9236f8d445a
+SHA1: 3d2e9376eae90fd26e2b5997aa93c646c65c8baa
+SHA256: 0057a25012502487da1cbbf799f98f2d91bd1d363194231e25e06c2a8efceb7a
 Section: Tweaks
 Priority: optional
 Homepage: https://github.com/stefanncm/wamods
