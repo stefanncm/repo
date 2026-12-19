@@ -1,23 +1,5 @@
 Package: com.adhush.tweak
 Version: 1.2.1
-Architecture: iphoneos-arm64e
-Maintainer: AdHush
-Installed-Size: 268
-Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, com.opa334.altlist, firmware (>= 15.0)
-Filename: debs/AdHush_1.2.1_roothide_iphoneos-arm64e.deb
-Size: 15980
-MD5sum: bef117d724bf444c1cbaaaf1bedc9af5
-SHA1: b99c163f4774322e0d68d701486d856905d5e939
-SHA256: 6cff62114b63f1291adc93c1fcc207b4688346af03096dac558c67168f1e99a7
-Section: Tweaks
-Priority: optional
-Description: Keeps Apple Music, YouTube, Spotify and other players going when apps and games show ads. Ad audio is muted or turned down, and apps can no longer stop your music. For Dopamine rootless and roothide on iOS 15.0 - 17.3.1 (tested on 15.6, 16.2, 16.5.1 and 17.3.1).
-Author: AdHush
-Icon: https://stefanncm.github.io/adhush/icon.png
-Name: AdHush
-
-Package: com.adhush.tweak
-Version: 1.2.1
 Architecture: iphoneos-arm64
 Maintainer: AdHush
 Installed-Size: 268
@@ -34,19 +16,37 @@ Author: AdHush
 Icon: https://stefanncm.github.io/adhush/icon.png
 Name: AdHush
 
-Package: com.stefanncm.orbit
-Version: 2.7.1
+Package: com.adhush.tweak
+Version: 1.2.1
 Architecture: iphoneos-arm64e
+Maintainer: AdHush
+Installed-Size: 268
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, com.opa334.altlist, firmware (>= 15.0)
+Filename: debs/AdHush_1.2.1_roothide_iphoneos-arm64e.deb
+Size: 15980
+MD5sum: bef117d724bf444c1cbaaaf1bedc9af5
+SHA1: b99c163f4774322e0d68d701486d856905d5e939
+SHA256: 6cff62114b63f1291adc93c1fcc207b4688346af03096dac558c67168f1e99a7
+Section: Tweaks
+Priority: optional
+Description: Keeps Apple Music, YouTube, Spotify and other players going when apps and games show ads. Ad audio is muted or turned down, and apps can no longer stop your music. For Dopamine rootless and roothide on iOS 15.0 - 17.3.1 (tested on 15.6, 16.2, 16.5.1 and 17.3.1).
+Author: AdHush
+Icon: https://stefanncm.github.io/adhush/icon.png
+Name: AdHush
+
+Package: com.stefanncm.orbit
+Version: 2.7.2
+Architecture: iphoneos-arm64
 Maintainer: stefanncm
 Installed-Size: 1088
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
 Conflicts: com.stefanncm.orbit17 (<< 2.0), com.stefanncm.orbit16 (<< 2.0), com.local.orbit17, com.local.jynx17
 Replaces: com.stefanncm.orbit17 (<< 2.0), com.stefanncm.orbit16 (<< 2.0), com.local.orbit17, com.local.jynx17
-Filename: debs/Orbit_2.7.1_roothide_iphoneos-arm64e.deb
-Size: 127210
-MD5sum: cc0fb4b466c1ba69099eeeb4f29802eb
-SHA1: 8372633218804de1ea66a6ed5dd26720501a5d22
-SHA256: 1e9578eb32bc452748e259e8d09d235fe21d0071a82f8b9dcd3a6c29b7a48e69
+Filename: debs/Orbit_2.7.2_rootless_iphoneos-arm64.deb
+Size: 127518
+MD5sum: ac1c833da2552863bdfd8726cf0a71e8
+SHA1: e9304285cfcf44633c7409c0761de57eab647d7d
+SHA256: bb39df4cbc17b3ccbb7223ccaeaf71d17ebf5c68138cb2508f7e9bfecc5c0de5
 Section: Tweaks
 Priority: optional
 Homepage: https://github.com/stefanncm/orbit
@@ -58,18 +58,18 @@ Name: Orbit
 Sileodepiction: https://stefanncm.github.io/orbit/depictions/orbit.json
 
 Package: com.stefanncm.orbit
-Version: 2.7.1
-Architecture: iphoneos-arm64
+Version: 2.7.2
+Architecture: iphoneos-arm64e
 Maintainer: stefanncm
 Installed-Size: 1088
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
 Conflicts: com.stefanncm.orbit17 (<< 2.0), com.stefanncm.orbit16 (<< 2.0), com.local.orbit17, com.local.jynx17
 Replaces: com.stefanncm.orbit17 (<< 2.0), com.stefanncm.orbit16 (<< 2.0), com.local.orbit17, com.local.jynx17
-Filename: debs/Orbit_2.7.1_rootless_iphoneos-arm64.deb
-Size: 127324
-MD5sum: 6cde8b361fd2911fc30dac1d08489100
-SHA1: d0e5fb320564f95daaaa2c9e2bb431dc9475a482
-SHA256: 3a6d71302df837abce826282e86e02b60a0cb5d15f3d9fa8fa15b4ab293873fc
+Filename: debs/Orbit_2.7.2_roothide_iphoneos-arm64e.deb
+Size: 127234
+MD5sum: bc83bed1480bb69165f9dd47822e8e23
+SHA1: d07fe08001b24e1f80c05b370cdcf40760e060c5
+SHA256: c3a0eb77bcd5925b44662d8f1d82a8f824a41eb3e6f390295f10652516feb96b
 Section: Tweaks
 Priority: optional
 Homepage: https://github.com/stefanncm/orbit
