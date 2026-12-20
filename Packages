@@ -34,6 +34,40 @@ Author: AdHush
 Icon: https://stefanncm.github.io/adhush/icon.png
 Name: AdHush
 
+Package: com.lucent.glass
+Version: 1.0.27
+Architecture: iphoneos-arm64e
+Maintainer: Lucent
+Installed-Size: 468
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
+Filename: debs/Lucent_1.0.27_roothide_iphoneos-arm64e.deb
+Size: 56302
+MD5sum: 86a78990762dd73d1598c2b13ada9e42
+SHA1: 11d80373b24518f6b0ef32ce939684e9ba2c7fbf
+SHA256: 166c998f05ff4241b91a2c1b6286dbe725aa8f5e4c16d04a17bce88d9440870f
+Section: Themes
+Priority: optional
+Description: A Liquid Glass look for iOS 15 - 17.3.1: glass dock, folders, Control Center, notifications and menus with an iOS 27-style Liquid Glass slider, and every app icon restyled as Default, Dark, Clear or Tinted.
+Author: Lucent
+Name: Lucent
+
+Package: com.lucent.glass
+Version: 1.0.27
+Architecture: iphoneos-arm64
+Maintainer: Lucent
+Installed-Size: 468
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
+Filename: debs/Lucent_1.0.27_rootless_iphoneos-arm64.deb
+Size: 56336
+MD5sum: dc649619d925ea7626f81847ddeac78a
+SHA1: ffb2d93f4070c359944dc5fb44975843a4db1dcb
+SHA256: d5b1bad3cf14fbc55b99fa685cb22c953b70d6666721d1e9ed804f9763f6aaad
+Section: Themes
+Priority: optional
+Description: A Liquid Glass look for iOS 15 - 17.3.1: glass dock, folders, Control Center, notifications and menus with an iOS 27-style Liquid Glass slider, and every app icon restyled as Default, Dark, Clear or Tinted.
+Author: Lucent
+Name: Lucent
+
 Package: com.stefanncm.orbit
 Version: 2.8.0
 Architecture: iphoneos-arm64e
