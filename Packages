@@ -1,23 +1,5 @@
 Package: com.adhush.tweak
 Version: 1.2.1
-Architecture: iphoneos-arm64e
-Maintainer: AdHush
-Installed-Size: 268
-Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, com.opa334.altlist, firmware (>= 15.0)
-Filename: debs/AdHush_1.2.1_roothide_iphoneos-arm64e.deb
-Size: 15980
-MD5sum: bef117d724bf444c1cbaaaf1bedc9af5
-SHA1: b99c163f4774322e0d68d701486d856905d5e939
-SHA256: 6cff62114b63f1291adc93c1fcc207b4688346af03096dac558c67168f1e99a7
-Section: Tweaks
-Priority: optional
-Description: Keeps Apple Music, YouTube, Spotify and other players going when apps and games show ads. Ad audio is muted or turned down, and apps can no longer stop your music. For Dopamine rootless and roothide on iOS 15.0 - 17.3.1 (tested on 15.6, 16.2, 16.5.1 and 17.3.1).
-Author: AdHush
-Icon: https://stefanncm.github.io/adhush/icon.png
-Name: AdHush
-
-Package: com.adhush.tweak
-Version: 1.2.1
 Architecture: iphoneos-arm64
 Maintainer: AdHush
 Installed-Size: 268
@@ -27,6 +9,24 @@ Size: 16076
 MD5sum: b06ba9841329e49c45d5602dc693d88c
 SHA1: d92b9468e2e0e723d1e3c4ea7520f330b7e35e17
 SHA256: fe2480986da3e780df99b6bccde483c4691bd9831bd1a45a5b0f6eae4cba95fd
+Section: Tweaks
+Priority: optional
+Description: Keeps Apple Music, YouTube, Spotify and other players going when apps and games show ads. Ad audio is muted or turned down, and apps can no longer stop your music. For Dopamine rootless and roothide on iOS 15.0 - 17.3.1 (tested on 15.6, 16.2, 16.5.1 and 17.3.1).
+Author: AdHush
+Icon: https://stefanncm.github.io/adhush/icon.png
+Name: AdHush
+
+Package: com.adhush.tweak
+Version: 1.2.1
+Architecture: iphoneos-arm64e
+Maintainer: AdHush
+Installed-Size: 268
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, com.opa334.altlist, firmware (>= 15.0)
+Filename: debs/AdHush_1.2.1_roothide_iphoneos-arm64e.deb
+Size: 15980
+MD5sum: bef117d724bf444c1cbaaaf1bedc9af5
+SHA1: b99c163f4774322e0d68d701486d856905d5e939
+SHA256: 6cff62114b63f1291adc93c1fcc207b4688346af03096dac558c67168f1e99a7
 Section: Tweaks
 Priority: optional
 Description: Keeps Apple Music, YouTube, Spotify and other players going when apps and games show ads. Ad audio is muted or turned down, and apps can no longer stop your music. For Dopamine rootless and roothide on iOS 15.0 - 17.3.1 (tested on 15.6, 16.2, 16.5.1 and 17.3.1).
@@ -74,29 +74,6 @@ Name: GlassKit 27
 
 Package: com.stefanncm.orbit
 Version: 2.9.0
-Architecture: iphoneos-arm64
-Maintainer: stefanncm
-Installed-Size: 1032
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Conflicts: com.stefanncm.orbit17 (<< 2.0), com.stefanncm.orbit16 (<< 2.0), com.local.orbit17, com.local.jynx17
-Replaces: com.stefanncm.orbit17 (<< 2.0), com.stefanncm.orbit16 (<< 2.0), com.local.orbit17, com.local.jynx17
-Filename: debs/Orbit_2.9.0_rootless_iphoneos-arm64.deb
-Size: 119292
-MD5sum: 6c3cd385e03e4099e35e50f457dcf28f
-SHA1: 640be5258819fe0395a330f9cacb21324b13e905
-SHA256: 879be663742d413020594fad61b9a1823869324a7e6be496da01d35f80afb794
-Section: Tweaks
-Priority: optional
-Homepage: https://github.com/stefanncm/orbit
-Description: All-in-one tweak for iOS 15, 16 and 17 (Dopamine rootless and RootHide): Lock Screen, Phone, SpringBoard, App Switcher, Control Center, Settings grouping and more, with backup and restore. Replaces Orbit16 and Orbit17 and keeps their settings.
-Author: stefanncm
-Depiction: https://stefanncm.github.io/orbit/depictions/orbit.html
-Icon: https://stefanncm.github.io/orbit/orbit-icon.png
-Name: Orbit
-Sileodepiction: https://stefanncm.github.io/orbit/depictions/orbit.json
-
-Package: com.stefanncm.orbit
-Version: 2.9.0
 Architecture: iphoneos-arm64e
 Maintainer: stefanncm
 Installed-Size: 1032
@@ -118,17 +95,40 @@ Icon: https://stefanncm.github.io/orbit/orbit-icon.png
 Name: Orbit
 Sileodepiction: https://stefanncm.github.io/orbit/depictions/orbit.json
 
+Package: com.stefanncm.orbit
+Version: 2.9.0
+Architecture: iphoneos-arm64
+Maintainer: stefanncm
+Installed-Size: 1032
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Conflicts: com.stefanncm.orbit17 (<< 2.0), com.stefanncm.orbit16 (<< 2.0), com.local.orbit17, com.local.jynx17
+Replaces: com.stefanncm.orbit17 (<< 2.0), com.stefanncm.orbit16 (<< 2.0), com.local.orbit17, com.local.jynx17
+Filename: debs/Orbit_2.9.0_rootless_iphoneos-arm64.deb
+Size: 119292
+MD5sum: 6c3cd385e03e4099e35e50f457dcf28f
+SHA1: 640be5258819fe0395a330f9cacb21324b13e905
+SHA256: 879be663742d413020594fad61b9a1823869324a7e6be496da01d35f80afb794
+Section: Tweaks
+Priority: optional
+Homepage: https://github.com/stefanncm/orbit
+Description: All-in-one tweak for iOS 15, 16 and 17 (Dopamine rootless and RootHide): Lock Screen, Phone, SpringBoard, App Switcher, Control Center, Settings grouping and more, with backup and restore. Replaces Orbit16 and Orbit17 and keeps their settings.
+Author: stefanncm
+Depiction: https://stefanncm.github.io/orbit/depictions/orbit.html
+Icon: https://stefanncm.github.io/orbit/orbit-icon.png
+Name: Orbit
+Sileodepiction: https://stefanncm.github.io/orbit/depictions/orbit.json
+
 Package: com.stefanncm.reflex
-Version: 1.7.8
+Version: 1.8.0
 Architecture: iphoneos-arm64e
 Maintainer: stefanncm
-Installed-Size: 1368
+Installed-Size: 1500
 Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
-Filename: debs/com.stefanncm.reflex_1.7.8_iphoneos-arm64e.deb
-Size: 270770
-MD5sum: 6b28f14713b7b85d305ebef15c4d8785
-SHA1: 74207f28d21e8eb2829f48569795b8237f918f31
-SHA256: 53de663b256f406bdb0ff4e5e1db4722e912a2ba081e24b0883777997e6d05da
+Filename: debs/com.stefanncm.reflex_1.8.0_iphoneos-arm64e.deb
+Size: 300636
+MD5sum: 4a273570656e35c676de2fb07f1fb3a8
+SHA1: 1966c8f2e7e3377efd8ccb223335fc9da821ed3a
+SHA256: 23a03170f93ea956a02c8d4b368a4cce36b27be837cd3f6b2bf4d323f0fb23d1
 Section: Utilities
 Priority: optional
 Homepage: https://github.com/stefanncm/reflex
@@ -140,16 +140,16 @@ Name: Reflex
 Sileodepiction: https://stefanncm.github.io/reflex/depictions/reflex.json
 
 Package: com.stefanncm.reflex
-Version: 1.7.8
+Version: 1.8.0
 Architecture: iphoneos-arm64
 Maintainer: stefanncm
-Installed-Size: 1368
+Installed-Size: 1500
 Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
-Filename: debs/com.stefanncm.reflex_1.7.8_iphoneos-arm64.deb
-Size: 270716
-MD5sum: 24ec55c68901e9c6edb86d4766c2901f
-SHA1: 46fe575c4691feecf35c41477776728879d83428
-SHA256: 300f9d068f890bbad14079bda1fc8ef5cb33217bf7eb3678c92fe574302d4a8b
+Filename: debs/com.stefanncm.reflex_1.8.0_iphoneos-arm64.deb
+Size: 300828
+MD5sum: 179e44a1006cd053be6d6488640c6dcf
+SHA1: ef76cf848a8f671b9726e6215df79d9fa86298be
+SHA256: e5d98f01b9043eb91997750b3e009ebd88d9948c28d93da58a11ddb2d70e1253
 Section: Utilities
 Priority: optional
 Homepage: https://github.com/stefanncm/reflex
