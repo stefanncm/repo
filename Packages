@@ -119,16 +119,16 @@ Name: Orbit
 Sileodepiction: https://stefanncm.github.io/orbit/depictions/orbit.json
 
 Package: com.stefanncm.reflex
-Version: 1.0.0
-Architecture: iphoneos-arm64e
+Version: 1.1.0
+Architecture: iphoneos-arm64
 Maintainer: stefanncm
-Installed-Size: 776
-Depends: mobilesubstrate, firmware (>= 15.0)
-Filename: debs/com.stefanncm.reflex_1.0.0_iphoneos-arm64e.deb
-Size: 161090
-MD5sum: 952618205c6d90d1ab061b18ed150132
-SHA1: f6dc30babfc2170d1520059b72151ba1f7d5e963
-SHA256: cc34a2cbfd516e9191fc0852ac3886a8fdcb5a526dc48f5bb925a9e796f815f3
+Installed-Size: 944
+Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
+Filename: debs/com.stefanncm.reflex_1.1.0_iphoneos-arm64.deb
+Size: 166014
+MD5sum: f3f967c48a37d162c8f2bf90bbbce42f
+SHA1: 0659f80765da550aa70eaef5de39a2477b6a12cf
+SHA256: dc5e811cd1b20919924c10951d935eb9b34cefec230cc2ea841ed0978df754a6
 Section: Utilities
 Priority: optional
 Homepage: https://github.com/stefanncm/reflex
@@ -140,16 +140,16 @@ Name: Reflex
 Sileodepiction: https://stefanncm.github.io/reflex/depictions/reflex.json
 
 Package: com.stefanncm.reflex
-Version: 1.0.0
-Architecture: iphoneos-arm64
+Version: 1.1.0
+Architecture: iphoneos-arm64e
 Maintainer: stefanncm
-Installed-Size: 776
-Depends: mobilesubstrate, firmware (>= 15.0)
-Filename: debs/com.stefanncm.reflex_1.0.0_iphoneos-arm64.deb
-Size: 161206
-MD5sum: 539b0766976bdb5eceeff1b18efaaa5e
-SHA1: e3a49bc1da913bb59a1e6158106fa5b6db2f20b3
-SHA256: 1d113432d5dc75a5af2c2ae9ebf78cab13ab60242c1fdaf259976575c56af4da
+Installed-Size: 944
+Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
+Filename: debs/com.stefanncm.reflex_1.1.0_iphoneos-arm64e.deb
+Size: 165864
+MD5sum: 7604390b17e713fbc7c6d62baa072cd6
+SHA1: 75196e3eca0e9cb1f5adb67809ecce3ca24d53ce
+SHA256: 6b870f714666d3c6141edafb9bebc369b8fdc595d75dad58f6398c3068f545af
 Section: Utilities
 Priority: optional
 Homepage: https://github.com/stefanncm/reflex
