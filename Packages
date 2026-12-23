@@ -35,18 +35,18 @@ Icon: https://stefanncm.github.io/adhush/icon.png
 Name: AdHush
 
 Package: com.stefanncm.glasskit27
-Version: 1.1.5
-Architecture: iphoneos-arm64e
+Version: 1.1.6
+Architecture: iphoneos-arm64
 Maintainer: stefanncm
 Installed-Size: 504
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
 Conflicts: com.lucent.glass
 Replaces: com.lucent.glass
-Filename: debs/GlassKit27_1.1.5_roothide_iphoneos-arm64e.deb
-Size: 111572
-MD5sum: ff39c5b1a6f29d469c68c22b5e728732
-SHA1: 61f698a15f7d52a23a44df1bcd1bbfb931f006be
-SHA256: ac3df5ebf888e08028bc417f127325715008955f31ff346c71bb28feb88719ae
+Filename: debs/GlassKit27_1.1.6_rootless_iphoneos-arm64.deb
+Size: 114512
+MD5sum: 3bdc6a9c33feb803363cb20541d00f57
+SHA1: 17fb2a9f65f1130f17ae70ecea78cbe4fe8df75a
+SHA256: eebec06e0cc3be910c52a3ce79074a3dc070ab18336cbecf049d92eec591d2dc
 Section: Themes
 Priority: optional
 Description: A Liquid Glass look for iOS 15 - 17.3.1: glass dock, folders, Control Center, notifications and menus with an iOS 27-style Liquid Glass slider, and every app icon restyled as Default, Dark, Clear or Tinted.
@@ -54,18 +54,18 @@ Author: stefanncm
 Name: GlassKit 27
 
 Package: com.stefanncm.glasskit27
-Version: 1.1.5
-Architecture: iphoneos-arm64
+Version: 1.1.6
+Architecture: iphoneos-arm64e
 Maintainer: stefanncm
 Installed-Size: 504
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
 Conflicts: com.lucent.glass
 Replaces: com.lucent.glass
-Filename: debs/GlassKit27_1.1.5_rootless_iphoneos-arm64.deb
-Size: 111828
-MD5sum: 538478c064f04bee05ae4ddacfffe02d
-SHA1: b2cc68be02496bf96e9af49d844cbd92ffbeaee5
-SHA256: 7980ae5d29bd56ecbea66594bb423a26833f9cc1cb1cc32dfb482668af74571e
+Filename: debs/GlassKit27_1.1.6_roothide_iphoneos-arm64e.deb
+Size: 114298
+MD5sum: 80cb0eb34b2f2b485eb4af3c228f7e35
+SHA1: 6c0499907f4bc36687aeee9d3e3d3cd96472267b
+SHA256: a71223789fb187fabab72b60779397c5c17dbc8b8ce69ea927a6acdd04064b46
 Section: Themes
 Priority: optional
 Description: A Liquid Glass look for iOS 15 - 17.3.1: glass dock, folders, Control Center, notifications and menus with an iOS 27-style Liquid Glass slider, and every app icon restyled as Default, Dark, Clear or Tinted.
