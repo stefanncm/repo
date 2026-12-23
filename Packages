@@ -1,23 +1,5 @@
 Package: com.adhush.tweak
 Version: 1.2.1
-Architecture: iphoneos-arm64
-Maintainer: AdHush
-Installed-Size: 268
-Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, com.opa334.altlist, firmware (>= 15.0)
-Filename: debs/AdHush_1.2.1_rootless_iphoneos-arm64.deb
-Size: 16076
-MD5sum: b06ba9841329e49c45d5602dc693d88c
-SHA1: d92b9468e2e0e723d1e3c4ea7520f330b7e35e17
-SHA256: fe2480986da3e780df99b6bccde483c4691bd9831bd1a45a5b0f6eae4cba95fd
-Section: Tweaks
-Priority: optional
-Description: Keeps Apple Music, YouTube, Spotify and other players going when apps and games show ads. Ad audio is muted or turned down, and apps can no longer stop your music. For Dopamine rootless and roothide on iOS 15.0 - 17.3.1 (tested on 15.6, 16.2, 16.5.1 and 17.3.1).
-Author: AdHush
-Icon: https://stefanncm.github.io/adhush/icon.png
-Name: AdHush
-
-Package: com.adhush.tweak
-Version: 1.2.1
 Architecture: iphoneos-arm64e
 Maintainer: AdHush
 Installed-Size: 268
@@ -34,66 +16,61 @@ Author: AdHush
 Icon: https://stefanncm.github.io/adhush/icon.png
 Name: AdHush
 
+Package: com.adhush.tweak
+Version: 1.2.1
+Architecture: iphoneos-arm64
+Maintainer: AdHush
+Installed-Size: 268
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, com.opa334.altlist, firmware (>= 15.0)
+Filename: debs/AdHush_1.2.1_rootless_iphoneos-arm64.deb
+Size: 16076
+MD5sum: b06ba9841329e49c45d5602dc693d88c
+SHA1: d92b9468e2e0e723d1e3c4ea7520f330b7e35e17
+SHA256: fe2480986da3e780df99b6bccde483c4691bd9831bd1a45a5b0f6eae4cba95fd
+Section: Tweaks
+Priority: optional
+Description: Keeps Apple Music, YouTube, Spotify and other players going when apps and games show ads. Ad audio is muted or turned down, and apps can no longer stop your music. For Dopamine rootless and roothide on iOS 15.0 - 17.3.1 (tested on 15.6, 16.2, 16.5.1 and 17.3.1).
+Author: AdHush
+Icon: https://stefanncm.github.io/adhush/icon.png
+Name: AdHush
+
 Package: com.stefanncm.glasskit27
-Version: 1.1.3
+Version: 1.1.4
+Architecture: iphoneos-arm64e
+Maintainer: stefanncm
+Installed-Size: 504
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
+Conflicts: com.lucent.glass
+Replaces: com.lucent.glass
+Filename: debs/GlassKit27_1.1.4_roothide_iphoneos-arm64e.deb
+Size: 110330
+MD5sum: b3e8d633de2aa51cf4897a3af733d25e
+SHA1: 028455eb96e3130ec3a21788469b65da0f22a52d
+SHA256: 7fb11cdff503d7119ef5f1c11c382a46c8ee48c88ceb9a8fb2ba5df06b728488
+Section: Themes
+Priority: optional
+Description: A Liquid Glass look for iOS 15 - 17.3.1: glass dock, folders, Control Center, notifications and menus with an iOS 27-style Liquid Glass slider, and every app icon restyled as Default, Dark, Clear or Tinted.
+Author: stefanncm
+Name: GlassKit 27
+
+Package: com.stefanncm.glasskit27
+Version: 1.1.4
 Architecture: iphoneos-arm64
 Maintainer: stefanncm
 Installed-Size: 504
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
 Conflicts: com.lucent.glass
 Replaces: com.lucent.glass
-Filename: debs/GlassKit27_1.1.3_rootless_iphoneos-arm64.deb
-Size: 61728
-MD5sum: 08607e0d9448c5dec84936cfa1143842
-SHA1: 45ec1c69760012767b5f096ff63fa9c44b59fc74
-SHA256: 9984591df53cecc16c950f9d1f1387cb2d48ed4bd07edecd80b4615c552f2dcb
+Filename: debs/GlassKit27_1.1.4_rootless_iphoneos-arm64.deb
+Size: 110564
+MD5sum: f30b7f823c465e8801be7e76228abbbc
+SHA1: 449320c6f3f5ebb95bc2a5655c9f60e8148c066b
+SHA256: e17c6c3387f33ba913d07ac7e6368b9efd96a689e8e33861cfacc84210a2841d
 Section: Themes
 Priority: optional
 Description: A Liquid Glass look for iOS 15 - 17.3.1: glass dock, folders, Control Center, notifications and menus with an iOS 27-style Liquid Glass slider, and every app icon restyled as Default, Dark, Clear or Tinted.
 Author: stefanncm
 Name: GlassKit 27
-
-Package: com.stefanncm.glasskit27
-Version: 1.1.3
-Architecture: iphoneos-arm64e
-Maintainer: stefanncm
-Installed-Size: 504
-Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
-Conflicts: com.lucent.glass
-Replaces: com.lucent.glass
-Filename: debs/GlassKit27_1.1.3_roothide_iphoneos-arm64e.deb
-Size: 61408
-MD5sum: 9c80c8e23e8c5d41782e8d9463328012
-SHA1: 8a87345d3425693d89d9b77a10f404cc57b26293
-SHA256: c0b85601faec33d3b80177c7dd7bb82173e8d99be0a2f592f19b3744dd1a2609
-Section: Themes
-Priority: optional
-Description: A Liquid Glass look for iOS 15 - 17.3.1: glass dock, folders, Control Center, notifications and menus with an iOS 27-style Liquid Glass slider, and every app icon restyled as Default, Dark, Clear or Tinted.
-Author: stefanncm
-Name: GlassKit 27
-
-Package: com.stefanncm.orbit
-Version: 2.9.0
-Architecture: iphoneos-arm64e
-Maintainer: stefanncm
-Installed-Size: 1032
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Conflicts: com.stefanncm.orbit17 (<< 2.0), com.stefanncm.orbit16 (<< 2.0), com.local.orbit17, com.local.jynx17
-Replaces: com.stefanncm.orbit17 (<< 2.0), com.stefanncm.orbit16 (<< 2.0), com.local.orbit17, com.local.jynx17
-Filename: debs/Orbit_2.9.0_roothide_iphoneos-arm64e.deb
-Size: 119448
-MD5sum: ffbd23e056789640dda6fdee23e8ebdb
-SHA1: a731e417267cdd379a6d6fcf30c571a70e13001c
-SHA256: c719f10598c10acb808ad43faafcd6ce543931381fd9969b68658a4744a48d52
-Section: Tweaks
-Priority: optional
-Homepage: https://github.com/stefanncm/orbit
-Description: All-in-one tweak for iOS 15, 16 and 17 (Dopamine rootless and RootHide): Lock Screen, Phone, SpringBoard, App Switcher, Control Center, Settings grouping and more, with backup and restore. Replaces Orbit16 and Orbit17 and keeps their settings.
-Author: stefanncm
-Depiction: https://stefanncm.github.io/orbit/depictions/orbit.html
-Icon: https://stefanncm.github.io/orbit/orbit-icon.png
-Name: Orbit
-Sileodepiction: https://stefanncm.github.io/orbit/depictions/orbit.json
 
 Package: com.stefanncm.orbit
 Version: 2.9.0
@@ -118,17 +95,40 @@ Icon: https://stefanncm.github.io/orbit/orbit-icon.png
 Name: Orbit
 Sileodepiction: https://stefanncm.github.io/orbit/depictions/orbit.json
 
-Package: com.stefanncm.reflex
-Version: 1.8.0
+Package: com.stefanncm.orbit
+Version: 2.9.0
 Architecture: iphoneos-arm64e
 Maintainer: stefanncm
-Installed-Size: 1500
+Installed-Size: 1032
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Conflicts: com.stefanncm.orbit17 (<< 2.0), com.stefanncm.orbit16 (<< 2.0), com.local.orbit17, com.local.jynx17
+Replaces: com.stefanncm.orbit17 (<< 2.0), com.stefanncm.orbit16 (<< 2.0), com.local.orbit17, com.local.jynx17
+Filename: debs/Orbit_2.9.0_roothide_iphoneos-arm64e.deb
+Size: 119448
+MD5sum: ffbd23e056789640dda6fdee23e8ebdb
+SHA1: a731e417267cdd379a6d6fcf30c571a70e13001c
+SHA256: c719f10598c10acb808ad43faafcd6ce543931381fd9969b68658a4744a48d52
+Section: Tweaks
+Priority: optional
+Homepage: https://github.com/stefanncm/orbit
+Description: All-in-one tweak for iOS 15, 16 and 17 (Dopamine rootless and RootHide): Lock Screen, Phone, SpringBoard, App Switcher, Control Center, Settings grouping and more, with backup and restore. Replaces Orbit16 and Orbit17 and keeps their settings.
+Author: stefanncm
+Depiction: https://stefanncm.github.io/orbit/depictions/orbit.html
+Icon: https://stefanncm.github.io/orbit/orbit-icon.png
+Name: Orbit
+Sileodepiction: https://stefanncm.github.io/orbit/depictions/orbit.json
+
+Package: com.stefanncm.reflex
+Version: 1.9.0
+Architecture: iphoneos-arm64e
+Maintainer: stefanncm
+Installed-Size: 1536
 Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
-Filename: debs/com.stefanncm.reflex_1.8.0_iphoneos-arm64e.deb
-Size: 300636
-MD5sum: 4a273570656e35c676de2fb07f1fb3a8
-SHA1: 1966c8f2e7e3377efd8ccb223335fc9da821ed3a
-SHA256: 23a03170f93ea956a02c8d4b368a4cce36b27be837cd3f6b2bf4d323f0fb23d1
+Filename: debs/com.stefanncm.reflex_1.9.0_iphoneos-arm64e.deb
+Size: 299922
+MD5sum: 7f221ebee61e949065af1c3c1a9cd4f0
+SHA1: 75011553b713f72361c2934d7c244d5d4b663b5a
+SHA256: f4c21160a86a970cbb015dd0a6991665dc30f20d85db55c2a7bbbf9b9b189371
 Section: Utilities
 Priority: optional
 Homepage: https://github.com/stefanncm/reflex
@@ -140,16 +140,16 @@ Name: Reflex
 Sileodepiction: https://stefanncm.github.io/reflex/depictions/reflex.json
 
 Package: com.stefanncm.reflex
-Version: 1.8.0
+Version: 1.9.0
 Architecture: iphoneos-arm64
 Maintainer: stefanncm
-Installed-Size: 1500
+Installed-Size: 1536
 Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
-Filename: debs/com.stefanncm.reflex_1.8.0_iphoneos-arm64.deb
-Size: 300828
-MD5sum: 179e44a1006cd053be6d6488640c6dcf
-SHA1: ef76cf848a8f671b9726e6215df79d9fa86298be
-SHA256: e5d98f01b9043eb91997750b3e009ebd88d9948c28d93da58a11ddb2d70e1253
+Filename: debs/com.stefanncm.reflex_1.9.0_iphoneos-arm64.deb
+Size: 299948
+MD5sum: 6d2647115a6503718c71431b5e1f5911
+SHA1: ba15ba0491472af900e9296b914386ffb9076c52
+SHA256: 466d4e58df2f5809a1005bff9e3a556b6d387634e188cad349a1d5a7f3355f9b
 Section: Utilities
 Priority: optional
 Homepage: https://github.com/stefanncm/reflex
