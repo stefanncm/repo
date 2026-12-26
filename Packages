@@ -160,6 +160,40 @@ Icon: https://stefanncm.github.io/reflex/icon.png
 Name: Reflex
 Sileodepiction: https://stefanncm.github.io/reflex/depictions/reflex.json
 
+Package: com.stefanncm.reglass
+Version: 0.2.10
+Architecture: iphoneos-arm64e
+Maintainer: stefanncm
+Installed-Size: 828
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0), firmware (<< 17.4)
+Filename: debs/Reglass_0.2.10_roothide_iphoneos-arm64e.deb
+Size: 260848
+MD5sum: 9a2f98b33c5bb301f200efe7ded9bf53
+SHA1: 8f2d10234f298c5f7565eae02670300d9a69b1f4
+SHA256: 7961c3572abd35f824ed1e39960c27b0c61c3e5e0cd671ec0772fd6eef8f4186
+Section: Tweaks
+Priority: optional
+Description: iOS 27's Liquid Glass bars inside apps: floating tab bars, glass bar buttons, toolbars and search fields. For iOS 15.0 - 17.3.1. Early test version, not yet tested on a device.
+Author: stefanncm
+Name: Reglass
+
+Package: com.stefanncm.reglass
+Version: 0.2.10
+Architecture: iphoneos-arm64
+Maintainer: stefanncm
+Installed-Size: 828
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0), firmware (<< 17.4)
+Filename: debs/Reglass_0.2.10_rootless_iphoneos-arm64.deb
+Size: 261032
+MD5sum: d284159750ad95b15a36a3b86b04caa9
+SHA1: ace8f773aa73a316ddfd2515c4cf889de275b473
+SHA256: 341de511aec2c4d0eebfa74574269796eaa40d5810010107d3ebf923d99f5e9b
+Section: Tweaks
+Priority: optional
+Description: iOS 27's Liquid Glass bars inside apps: floating tab bars, glass bar buttons, toolbars and search fields. For iOS 15.0 - 17.3.1. Early test version, not yet tested on a device.
+Author: stefanncm
+Name: Reglass
+
 Package: com.stefanncm.rewind17
 Version: 1.3.13
 Architecture: iphoneos-arm64
