@@ -73,18 +73,18 @@ Author: stefanncm
 Name: GlassKit 27
 
 Package: com.stefanncm.orbit
-Version: 2.9.0
+Version: 2.9.1
 Architecture: iphoneos-arm64
 Maintainer: stefanncm
-Installed-Size: 1032
+Installed-Size: 1052
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
 Conflicts: com.stefanncm.orbit17 (<< 2.0), com.stefanncm.orbit16 (<< 2.0), com.local.orbit17, com.local.jynx17
 Replaces: com.stefanncm.orbit17 (<< 2.0), com.stefanncm.orbit16 (<< 2.0), com.local.orbit17, com.local.jynx17
-Filename: debs/Orbit_2.9.0_rootless_iphoneos-arm64.deb
-Size: 119292
-MD5sum: 6c3cd385e03e4099e35e50f457dcf28f
-SHA1: 640be5258819fe0395a330f9cacb21324b13e905
-SHA256: 879be663742d413020594fad61b9a1823869324a7e6be496da01d35f80afb794
+Filename: debs/Orbit_2.9.1_rootless_iphoneos-arm64.deb
+Size: 121818
+MD5sum: 21cfb1e5c88f41ce7005bf3c3ffd51f6
+SHA1: 11b104b4466117f641c880e34e4e7a338a73dbe6
+SHA256: 14f76eabd548c1999c82cedd23342941ed6b79639c0143d26ec8b246fbec7532
 Section: Tweaks
 Priority: optional
 Homepage: https://github.com/stefanncm/orbit
@@ -96,18 +96,18 @@ Name: Orbit
 Sileodepiction: https://stefanncm.github.io/orbit/depictions/orbit.json
 
 Package: com.stefanncm.orbit
-Version: 2.9.0
+Version: 2.9.1
 Architecture: iphoneos-arm64e
 Maintainer: stefanncm
-Installed-Size: 1032
+Installed-Size: 1052
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
 Conflicts: com.stefanncm.orbit17 (<< 2.0), com.stefanncm.orbit16 (<< 2.0), com.local.orbit17, com.local.jynx17
 Replaces: com.stefanncm.orbit17 (<< 2.0), com.stefanncm.orbit16 (<< 2.0), com.local.orbit17, com.local.jynx17
-Filename: debs/Orbit_2.9.0_roothide_iphoneos-arm64e.deb
-Size: 119448
-MD5sum: ffbd23e056789640dda6fdee23e8ebdb
-SHA1: a731e417267cdd379a6d6fcf30c571a70e13001c
-SHA256: c719f10598c10acb808ad43faafcd6ce543931381fd9969b68658a4744a48d52
+Filename: debs/Orbit_2.9.1_roothide_iphoneos-arm64e.deb
+Size: 121570
+MD5sum: 974402fdcf27cb3cfe5199e32702453f
+SHA1: f6acdf57838192a0d2b87adce4684a8c193592d2
+SHA256: a5c9d6f3d153c01c713b25b02e86af1096bc8ce0218afee25fbb4977e59c72e7
 Section: Tweaks
 Priority: optional
 Homepage: https://github.com/stefanncm/orbit
@@ -161,36 +161,36 @@ Name: Reflex
 Sileodepiction: https://stefanncm.github.io/reflex/depictions/reflex.json
 
 Package: com.stefanncm.reglass
-Version: 0.2.10
+Version: 0.3.29
 Architecture: iphoneos-arm64e
 Maintainer: stefanncm
-Installed-Size: 828
+Installed-Size: 2824
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0), firmware (<< 17.4)
-Filename: debs/Reglass_0.2.10_roothide_iphoneos-arm64e.deb
-Size: 260848
-MD5sum: 9a2f98b33c5bb301f200efe7ded9bf53
-SHA1: 8f2d10234f298c5f7565eae02670300d9a69b1f4
-SHA256: 7961c3572abd35f824ed1e39960c27b0c61c3e5e0cd671ec0772fd6eef8f4186
+Filename: debs/Reglass_0.3.29_roothide_iphoneos-arm64e.deb
+Size: 1082140
+MD5sum: 514106ececfba045e194bbdabd7276fa
+SHA1: dfa3b3cf75c4e920e36884575d2d113baff82716
+SHA256: 9cc8948be8a467d687b81df0a215a14eb07bcbb594c060145a88b343a0583d9b
 Section: Tweaks
 Priority: optional
-Description: iOS 27's Liquid Glass bars inside apps: floating tab bars, glass bar buttons, toolbars and search fields. For iOS 15.0 - 17.3.1. Early test version, not yet tested on a device.
+Description: The iOS 27 look inside your apps: glass tab bars, buttons and toolbars, menus, pop-ups, switches and sliders. Early test version for iOS 15.0 - 17.3.1, so far only tested on 17.3.1.
 Author: stefanncm
 Name: Reglass
 
 Package: com.stefanncm.reglass
-Version: 0.2.10
+Version: 0.3.29
 Architecture: iphoneos-arm64
 Maintainer: stefanncm
-Installed-Size: 828
+Installed-Size: 2824
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0), firmware (<< 17.4)
-Filename: debs/Reglass_0.2.10_rootless_iphoneos-arm64.deb
-Size: 261032
-MD5sum: d284159750ad95b15a36a3b86b04caa9
-SHA1: ace8f773aa73a316ddfd2515c4cf889de275b473
-SHA256: 341de511aec2c4d0eebfa74574269796eaa40d5810010107d3ebf923d99f5e9b
+Filename: debs/Reglass_0.3.29_rootless_iphoneos-arm64.deb
+Size: 1082488
+MD5sum: 8ac2d8b52bc38846832423e541d6f8f0
+SHA1: 590f40221f4dcde7c0b5164d8be283a746569a63
+SHA256: 6a49bb47b5dd9c72ae91ccfbcb2d0cec82e20ace899015092b07f884e22afc30
 Section: Tweaks
 Priority: optional
-Description: iOS 27's Liquid Glass bars inside apps: floating tab bars, glass bar buttons, toolbars and search fields. For iOS 15.0 - 17.3.1. Early test version, not yet tested on a device.
+Description: The iOS 27 look inside your apps: glass tab bars, buttons and toolbars, menus, pop-ups, switches and sliders. Early test version for iOS 15.0 - 17.3.1, so far only tested on 17.3.1.
 Author: stefanncm
 Name: Reglass
 
